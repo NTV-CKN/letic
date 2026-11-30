@@ -1,0 +1,1953 @@
+[
+  {
+    "id": "exam18-32-34",
+    "exam": "Đề mô phỏng số 18",
+    "questions": [
+      {
+        "number": 32,
+        "prompt": {
+          "en": "Why is the woman calling?",
+          "vi_correct": "Tại sao người phụ nữ gọi điện?",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ gọi cho ai?",
+              "reason": "Why hỏi lý do, không hỏi người nhận cuộc gọi."
+            },
+            {
+              "text": "Người phụ nữ sẽ gọi lại khi nào?",
+              "reason": "Câu hỏi không hỏi thời điểm gọi lại."
+            },
+            {
+              "text": "Người phụ nữ gọi điện từ đâu?",
+              "reason": "Why hỏi mục đích, không hỏi địa điểm."
+            }
+          ],
+          "keywords": [
+            "why",
+            "calling"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "To inquire about a procedure",
+            "vi_correct": "Để hỏi về một thủ tục",
+            "vi_distractors": [
+              {
+                "text": "Để thực hiện một thủ tục",
+                "reason": "Inquire about là hỏi thông tin, không phải tiến hành."
+              },
+              {
+                "text": "Để khiếu nại về một thủ tục",
+                "reason": "Inquire không có nghĩa là khiếu nại."
+              }
+            ],
+            "keywords": [
+              "inquire",
+              "procedure"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "To pay a late fee",
+            "vi_correct": "Để trả phí trễ hạn",
+            "vi_distractors": [
+              {
+                "text": "Để nhận lại khoản phí trễ hạn",
+                "reason": "Pay là trả tiền, không phải nhận lại tiền."
+              },
+              {
+                "text": "Để thanh toán đúng hạn",
+                "reason": "Late fee là phí do trễ hạn, không phải thanh toán đúng hạn."
+              }
+            ],
+            "keywords": [
+              "pay",
+              "late fee"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "To book some plane tickets",
+            "vi_correct": "Để đặt một vài vé máy bay",
+            "vi_distractors": [
+              {
+                "text": "Để hủy một vài vé máy bay",
+                "reason": "Book là đặt vé, không phải hủy vé."
+              },
+              {
+                "text": "Để lên máy bay",
+                "reason": "Book tickets là đặt vé, không phải lên máy bay."
+              }
+            ],
+            "keywords": [
+              "book",
+              "plane tickets"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "To report a lost passport",
+            "vi_correct": "Để trình báo hộ chiếu bị mất",
+            "vi_distractors": [
+              {
+                "text": "Để gia hạn hộ chiếu",
+                "reason": "Lost là bị mất; gia hạn là renew."
+              },
+              {
+                "text": "Để báo rằng hộ chiếu đã được tìm thấy",
+                "reason": "Lost passport là hộ chiếu bị mất, không phải đã tìm thấy."
+              }
+            ],
+            "keywords": [
+              "report",
+              "lost passport"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "prompt": {
+          "en": "Why will the woman travel to Singapore?",
+          "vi_correct": "Tại sao người phụ nữ sẽ đi Singapore?",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ sẽ đi Singapore bằng cách nào?",
+              "reason": "Why hỏi lý do, không hỏi phương tiện."
+            },
+            {
+              "text": "Người phụ nữ sẽ đi Singapore khi nào?",
+              "reason": "Câu hỏi không hỏi thời gian."
+            },
+            {
+              "text": "Người phụ nữ đã đi Singapore chưa?",
+              "reason": "Will diễn tả kế hoạch tương lai, không hỏi việc đã xảy ra."
+            }
+          ],
+          "keywords": [
+            "why",
+            "travel",
+            "Singapore"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "To inspect a facility",
+            "vi_correct": "Để kiểm tra một cơ sở",
+            "vi_distractors": [
+              {
+                "text": "Để xây dựng một cơ sở",
+                "reason": "Inspect là kiểm tra, không phải xây dựng."
+              },
+              {
+                "text": "Để thuê một cơ sở",
+                "reason": "Inspect không có nghĩa là thuê."
+              }
+            ],
+            "keywords": [
+              "inspect",
+              "facility"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "To receive an award",
+            "vi_correct": "Để nhận một giải thưởng",
+            "vi_distractors": [
+              {
+                "text": "Để trao một giải thưởng",
+                "reason": "Receive là nhận, không phải trao."
+              },
+              {
+                "text": "Để đăng ký nhận thưởng",
+                "reason": "Receive an award là nhận giải, không phải đăng ký."
+              }
+            ],
+            "keywords": [
+              "receive",
+              "award"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "To sign a contract",
+            "vi_correct": "Để ký một hợp đồng",
+            "vi_distractors": [
+              {
+                "text": "Để hủy một hợp đồng",
+                "reason": "Sign là ký, không phải hủy."
+              },
+              {
+                "text": "Để đọc lại hợp đồng",
+                "reason": "Câu này nói ký hợp đồng, không phải đọc lại."
+              }
+            ],
+            "keywords": [
+              "sign",
+              "contract"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "To take a vacation",
+            "vi_correct": "Để đi nghỉ",
+            "vi_distractors": [
+              {
+                "text": "Để lên kế hoạch cho kỳ nghỉ",
+                "reason": "Take a vacation là đi nghỉ, không phải lên kế hoạch."
+              },
+              {
+                "text": "Để trở về sau kỳ nghỉ",
+                "reason": "Take không diễn tả việc trở về."
+              }
+            ],
+            "keywords": [
+              "take",
+              "vacation"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "prompt": {
+          "en": "What does the woman plan to do?",
+          "vi_correct": "Người phụ nữ dự định làm gì?",
+          "vi_distractors": [
+            {
+              "text": "Ai dự định làm việc đó?",
+              "reason": "What hỏi hành động, không hỏi người thực hiện."
+            },
+            {
+              "text": "Người phụ nữ đã làm việc đó chưa?",
+              "reason": "Plan to hỏi dự định, không hỏi việc đã hoàn thành."
+            },
+            {
+              "text": "Người phụ nữ dự định làm việc đó ở đâu?",
+              "reason": "Câu hỏi không hỏi địa điểm."
+            }
+          ],
+          "keywords": [
+            "what",
+            "plan to do"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "Call back later",
+            "vi_correct": "Gọi lại sau",
+            "vi_distractors": [
+              {
+                "text": "Chờ người khác gọi lại",
+                "reason": "Call back là chủ thể tự gọi lại."
+              },
+              {
+                "text": "Gọi ngay lập tức",
+                "reason": "Later nghĩa là sau, không phải ngay lập tức."
+              }
+            ],
+            "keywords": [
+              "call back",
+              "later"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "Use an express service",
+            "vi_correct": "Sử dụng dịch vụ làm nhanh",
+            "vi_distractors": [
+              {
+                "text": "Cung cấp một dịch vụ nhanh",
+                "reason": "Use là sử dụng dịch vụ, không phải cung cấp dịch vụ."
+              },
+              {
+                "text": "Sử dụng dịch vụ thông thường",
+                "reason": "Express là nhanh/cấp tốc, trái nghĩa với thông thường."
+              }
+            ],
+            "keywords": [
+              "use",
+              "express service"
+            ],
+            "correct": true
+          },
+          {
+            "label": "C",
+            "en": "Postpone her trip",
+            "vi_correct": "Hoãn chuyến đi của cô ấy",
+            "vi_distractors": [
+              {
+                "text": "Dời chuyến đi lên sớm hơn",
+                "reason": "Postpone là hoãn sang muộn hơn."
+              },
+              {
+                "text": "Hủy chuyến đi của cô ấy",
+                "reason": "Hoãn không đồng nghĩa với hủy."
+              }
+            ],
+            "keywords": [
+              "postpone",
+              "trip"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "Search for information online",
+            "vi_correct": "Tìm thông tin trên mạng",
+            "vi_distractors": [
+              {
+                "text": "Đăng thông tin lên mạng",
+                "reason": "Search for là tìm kiếm, không phải đăng tải."
+              },
+              {
+                "text": "Tìm thông tin ngoại tuyến",
+                "reason": "Online nghĩa là trên mạng."
+              }
+            ],
+            "keywords": [
+              "search for",
+              "online"
+            ],
+            "correct": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam18-35-37",
+    "exam": "Đề mô phỏng số 18",
+    "questions": [
+      {
+        "number": 35,
+        "prompt": {
+          "en": "Who most likely is the man?",
+          "vi_correct": "Người đàn ông có khả năng là ai nhất?",
+          "vi_distractors": [
+            {
+              "text": "Người đàn ông muốn gặp ai nhất?",
+              "reason": "Who hỏi danh tính, không hỏi người anh ấy muốn gặp."
+            },
+            {
+              "text": "Người đàn ông làm việc ở đâu?",
+              "reason": "Câu hỏi không hỏi địa điểm."
+            },
+            {
+              "text": "Người đàn ông đã làm gì?",
+              "reason": "Câu hỏi không hỏi hành động đã xảy ra."
+            }
+          ],
+          "keywords": [
+            "who",
+            "most likely"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "A technician",
+            "vi_correct": "Một kỹ thuật viên",
+            "vi_distractors": [
+              {
+                "text": "Một khách hàng",
+                "reason": "Technician là kỹ thuật viên."
+              },
+              {
+                "text": "Một nhân viên bán hàng",
+                "reason": "Đây là chức danh kỹ thuật, không phải bán hàng."
+              }
+            ],
+            "keywords": [
+              "technician"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "A security guard",
+            "vi_correct": "Một nhân viên bảo vệ",
+            "vi_distractors": [
+              {
+                "text": "Một kỹ thuật viên bảo mật",
+                "reason": "Security guard là nhân viên bảo vệ."
+              },
+              {
+                "text": "Một nhân viên lễ tân",
+                "reason": "Guard là người bảo vệ."
+              }
+            ],
+            "keywords": [
+              "security guard"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "A salesperson",
+            "vi_correct": "Một nhân viên bán hàng",
+            "vi_distractors": [
+              {
+                "text": "Một nhân viên mua hàng",
+                "reason": "Salesperson là người bán hàng."
+              },
+              {
+                "text": "Một nhân viên kỹ thuật",
+                "reason": "Salesperson làm công việc bán hàng."
+              }
+            ],
+            "keywords": [
+              "salesperson"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "A new client",
+            "vi_correct": "Một khách hàng mới",
+            "vi_distractors": [
+              {
+                "text": "Một nhân viên mới",
+                "reason": "Client là khách hàng, không phải nhân viên."
+              },
+              {
+                "text": "Một khách hàng cũ",
+                "reason": "New nghĩa là mới."
+              }
+            ],
+            "keywords": [
+              "new client"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 36,
+        "prompt": {
+          "en": "What problem does the woman mention?",
+          "vi_correct": "Người phụ nữ đề cập đến vấn đề gì?",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ giải quyết vấn đề nào?",
+              "reason": "Mention hỏi vấn đề được nhắc đến, không hỏi cách giải quyết."
+            },
+            {
+              "text": "Ai nhắc đến vấn đề?",
+              "reason": "What problem hỏi nội dung vấn đề."
+            },
+            {
+              "text": "Vấn đề xảy ra ở đâu?",
+              "reason": "Câu hỏi không hỏi địa điểm."
+            }
+          ],
+          "keywords": [
+            "what problem",
+            "mention"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "A door is locked shut",
+            "vi_correct": "Một cánh cửa bị khóa chặt",
+            "vi_distractors": [
+              {
+                "text": "Một cánh cửa đang mở rộng",
+                "reason": "Locked shut nghĩa là bị khóa chặt."
+              },
+              {
+                "text": "Một cánh cửa bị hỏng",
+                "reason": "Câu này nói cửa bị khóa, không nói bị hỏng."
+              }
+            ],
+            "keywords": [
+              "door",
+              "locked shut"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "A business has closed",
+            "vi_correct": "Một doanh nghiệp đã đóng cửa",
+            "vi_distractors": [
+              {
+                "text": "Một doanh nghiệp sắp khai trương",
+                "reason": "Has closed là đã đóng cửa."
+              },
+              {
+                "text": "Một doanh nghiệp đang mở rộng",
+                "reason": "Closed không có nghĩa là mở rộng."
+              }
+            ],
+            "keywords": [
+              "business",
+              "closed"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "An area is off limits",
+            "vi_correct": "Một khu vực bị cấm ra vào",
+            "vi_distractors": [
+              {
+                "text": "Một khu vực được tự do đi lại",
+                "reason": "Off limits nghĩa là bị cấm tiếp cận."
+              },
+              {
+                "text": "Một khu vực đang đóng cửa kinh doanh",
+                "reason": "Off limits chỉ khu vực không được vào."
+              }
+            ],
+            "keywords": [
+              "area",
+              "off limits"
+            ],
+            "correct": true
+          },
+          {
+            "label": "D",
+            "en": "An employee is absent",
+            "vi_correct": "Một nhân viên vắng mặt",
+            "vi_distractors": [
+              {
+                "text": "Một nhân viên đã có mặt",
+                "reason": "Absent là vắng mặt."
+              },
+              {
+                "text": "Một nhân viên đang nghỉ phép dài hạn",
+                "reason": "Absent không cho biết lý do hay thời hạn vắng mặt."
+              }
+            ],
+            "keywords": [
+              "employee",
+              "absent"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 37,
+        "prompt": {
+          "en": "What does the man ask about?",
+          "vi_correct": "Người đàn ông hỏi về điều gì?",
+          "vi_distractors": [
+            {
+              "text": "Người đàn ông hỏi ai về việc đó?",
+              "reason": "What hỏi nội dung, không hỏi người được hỏi."
+            },
+            {
+              "text": "Người đàn ông hỏi vào lúc nào?",
+              "reason": "Câu hỏi không hỏi thời gian."
+            },
+            {
+              "text": "Người đàn ông trả lời câu hỏi nào?",
+              "reason": "Ask about là hỏi về, không phải trả lời."
+            }
+          ],
+          "keywords": [
+            "what",
+            "ask about"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "Where to submit an invoice",
+            "vi_correct": "Nơi nộp hóa đơn",
+            "vi_distractors": [
+              {
+                "text": "Nơi nhận hóa đơn",
+                "reason": "Submit là nộp, không phải nhận."
+              },
+              {
+                "text": "Thời điểm thanh toán hóa đơn",
+                "reason": "Where hỏi địa điểm."
+              }
+            ],
+            "keywords": [
+              "where",
+              "submit",
+              "invoice"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "When some equipment will arrive",
+            "vi_correct": "Khi nào một số thiết bị sẽ đến",
+            "vi_distractors": [
+              {
+                "text": "Thiết bị sẽ được giao đến đâu",
+                "reason": "When hỏi thời gian, không hỏi nơi đến."
+              },
+              {
+                "text": "Khi nào thiết bị được gửi đi",
+                "reason": "Will arrive là sẽ đến, không phải sẽ gửi đi."
+              }
+            ],
+            "keywords": [
+              "when",
+              "equipment",
+              "arrive"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "Where to park his truck",
+            "vi_correct": "Nơi đỗ xe tải của anh ấy",
+            "vi_distractors": [
+              {
+                "text": "Cách sửa xe tải của anh ấy",
+                "reason": "Where to park hỏi nơi đỗ xe."
+              },
+              {
+                "text": "Nơi đỗ xe tải của người khác",
+                "reason": "His là của anh ấy."
+              }
+            ],
+            "keywords": [
+              "where",
+              "park",
+              "truck"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "When the work will be completed",
+            "vi_correct": "Khi nào công việc sẽ hoàn thành",
+            "vi_distractors": [
+              {
+                "text": "Ai sẽ hoàn thành công việc",
+                "reason": "When hỏi thời gian, không hỏi người."
+              },
+              {
+                "text": "Khi nào công việc bắt đầu",
+                "reason": "Completed là hoàn thành, không phải bắt đầu."
+              }
+            ],
+            "keywords": [
+              "when",
+              "work",
+              "completed"
+            ],
+            "correct": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam29-32-34",
+    "exam": "Đề thi thử số 29",
+    "questions": [
+      {
+        "number": 32,
+        "prompt": {
+          "en": "Why is the man calling?",
+          "vi_correct": "Tại sao người đàn ông gọi điện?",
+          "vi_distractors": [
+            {
+              "text": "Người đàn ông gọi cho ai?",
+              "reason": "Why hỏi lý do, không hỏi người nhận cuộc gọi."
+            },
+            {
+              "text": "Người đàn ông gọi điện vào lúc nào?",
+              "reason": "Câu hỏi không hỏi thời gian."
+            },
+            {
+              "text": "Người đàn ông gọi điện từ đâu?",
+              "reason": "Câu hỏi không hỏi địa điểm."
+            }
+          ],
+          "keywords": [
+            "why",
+            "calling"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "To confirm a treatment technique",
+            "vi_correct": "Để xác nhận một phương pháp điều trị",
+            "vi_distractors": [
+              {
+                "text": "Để điều trị một kỹ thuật",
+                "reason": "Treatment technique là phương pháp điều trị."
+              },
+              {
+                "text": "Để hủy một phương pháp điều trị",
+                "reason": "Confirm là xác nhận, không phải hủy."
+              }
+            ],
+            "keywords": [
+              "confirm",
+              "treatment technique"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "To find out some business hours",
+            "vi_correct": "Để hỏi giờ mở cửa",
+            "vi_distractors": [
+              {
+                "text": "Để thông báo giờ làm việc",
+                "reason": "Find out là tìm hiểu, không phải thông báo."
+              },
+              {
+                "text": "Để hỏi số giờ làm việc",
+                "reason": "Business hours là khung giờ mở cửa, không phải số lượng giờ."
+              }
+            ],
+            "keywords": [
+              "find out",
+              "business hours"
+            ],
+            "correct": true
+          },
+          {
+            "label": "C",
+            "en": "To order some prescriptions",
+            "vi_correct": "Để đặt một số đơn thuốc",
+            "vi_distractors": [
+              {
+                "text": "Để kê một số đơn thuốc",
+                "reason": "Order là đặt; kê đơn thường là prescribe."
+              },
+              {
+                "text": "Để nhận các đơn thuốc đã đặt",
+                "reason": "Câu này nói đặt đơn, không nói nhận hàng."
+              }
+            ],
+            "keywords": [
+              "order",
+              "prescriptions"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "To give an authorization",
+            "vi_correct": "Để cấp phép",
+            "vi_distractors": [
+              {
+                "text": "Để xin cấp phép",
+                "reason": "Give là cấp/cho phép, không phải xin."
+              },
+              {
+                "text": "Để rút lại sự cho phép",
+                "reason": "Give an authorization là cấp phép, không phải thu hồi."
+              }
+            ],
+            "keywords": [
+              "give",
+              "authorization"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "prompt": {
+          "en": "What problem does the woman mention?",
+          "vi_correct": "Người phụ nữ đề cập đến vấn đề gì?",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ đã đề cập vấn đề đó khi nào?",
+              "reason": "What hỏi nội dung vấn đề."
+            },
+            {
+              "text": "Ai đề cập đến vấn đề?",
+              "reason": "What problem hỏi vấn đề gì, không hỏi ai."
+            },
+            {
+              "text": "Người phụ nữ giải quyết vấn đề ra sao?",
+              "reason": "Câu hỏi hỏi vấn đề được nêu, không hỏi cách giải quyết."
+            }
+          ],
+          "keywords": [
+            "what problem",
+            "mention"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "A pharmacist has not yet arrived",
+            "vi_correct": "Một dược sĩ vẫn chưa đến",
+            "vi_distractors": [
+              {
+                "text": "Một dược sĩ đã rời đi",
+                "reason": "Has not yet arrived là vẫn chưa đến."
+              },
+              {
+                "text": "Một dược sĩ sẽ đến muộn",
+                "reason": "Câu nói chưa đến, không khẳng định sẽ đến muộn."
+              }
+            ],
+            "keywords": [
+              "pharmacist",
+              "not yet arrived"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "A pharmacy is closed on weekends",
+            "vi_correct": "Một hiệu thuốc đóng cửa vào cuối tuần",
+            "vi_distractors": [
+              {
+                "text": "Một hiệu thuốc mở cửa vào cuối tuần",
+                "reason": "Closed là đóng cửa, trái nghĩa với mở cửa."
+              },
+              {
+                "text": "Một hiệu thuốc đóng cửa vào ngày thường",
+                "reason": "Weekends là cuối tuần."
+              }
+            ],
+            "keywords": [
+              "pharmacy",
+              "closed",
+              "weekends"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "A handwritten message is unclear",
+            "vi_correct": "Một tin nhắn viết tay không rõ ràng",
+            "vi_distractors": [
+              {
+                "text": "Một tin nhắn viết tay rất dễ đọc",
+                "reason": "Unclear là không rõ, không phải dễ đọc."
+              },
+              {
+                "text": "Một tin nhắn được đánh máy bị thiếu",
+                "reason": "Handwritten là viết tay."
+              }
+            ],
+            "keywords": [
+              "handwritten",
+              "unclear"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "A product is not in stock",
+            "vi_correct": "Một sản phẩm hiện không có sẵn trong kho",
+            "vi_distractors": [
+              {
+                "text": "Một sản phẩm đã được nhập kho",
+                "reason": "Not in stock nghĩa là không có hàng."
+              },
+              {
+                "text": "Một sản phẩm đang được giảm giá",
+                "reason": "In stock nói về tình trạng hàng tồn, không phải giá bán."
+              }
+            ],
+            "keywords": [
+              "product",
+              "not in stock"
+            ],
+            "correct": true
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "prompt": {
+          "en": "What does the woman recommend?",
+          "vi_correct": "Người phụ nữ khuyên điều gì?",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ khuyên ai?",
+              "reason": "What hỏi nội dung lời khuyên."
+            },
+            {
+              "text": "Người phụ nữ nhận được lời khuyên nào?",
+              "reason": "Recommend là khuyên người khác, không hỏi lời khuyên nhận được."
+            },
+            {
+              "text": "Người phụ nữ khuyên vào lúc nào?",
+              "reason": "Câu hỏi không hỏi thời gian."
+            }
+          ],
+          "keywords": [
+            "what",
+            "recommend"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "Trying a direct shipping service",
+            "vi_correct": "Thử dịch vụ giao hàng trực tiếp",
+            "vi_distractors": [
+              {
+                "text": "Cung cấp dịch vụ giao hàng trực tiếp",
+                "reason": "Trying là thử sử dụng, không phải cung cấp."
+              },
+              {
+                "text": "Tránh dịch vụ giao hàng trực tiếp",
+                "reason": "Try không có nghĩa là tránh."
+              }
+            ],
+            "keywords": [
+              "trying",
+              "direct shipping"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "Reading the back of a box",
+            "vi_correct": "Đọc mặt sau của một chiếc hộp",
+            "vi_distractors": [
+              {
+                "text": "Viết lên mặt sau của hộp",
+                "reason": "Reading là đọc, không phải viết."
+              },
+              {
+                "text": "Đọc bên trong hộp",
+                "reason": "Back là mặt sau, không phải bên trong."
+              }
+            ],
+            "keywords": [
+              "reading",
+              "back of a box"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "Communicating by e-mail",
+            "vi_correct": "Trao đổi qua email",
+            "vi_distractors": [
+              {
+                "text": "Gửi email để quảng cáo",
+                "reason": "Communicating là trao đổi thông tin, không nhất thiết là quảng cáo."
+              },
+              {
+                "text": "Tránh liên lạc qua email",
+                "reason": "Communicating by e-mail là trao đổi qua email."
+              }
+            ],
+            "keywords": [
+              "communicating",
+              "e-mail"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "Taking another medication",
+            "vi_correct": "Dùng một loại thuốc khác",
+            "vi_distractors": [
+              {
+                "text": "Ngừng dùng mọi loại thuốc",
+                "reason": "Another medication là một loại thuốc khác, không phải ngừng thuốc."
+              },
+              {
+                "text": "Đưa thuốc cho người khác",
+                "reason": "Take medication ở đây là dùng thuốc."
+              }
+            ],
+            "keywords": [
+              "taking",
+              "another medication"
+            ],
+            "correct": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam29-35-37",
+    "exam": "Đề thi thử số 29",
+    "questions": [
+      {
+        "number": 35,
+        "prompt": {
+          "en": "What does the woman imply when she says, “What is it?”",
+          "vi_correct": "Người phụ nữ ngụ ý điều gì khi nói: “Có chuyện gì vậy?”",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ hỏi món đồ đó là gì.",
+              "reason": "Câu nói đáp lại lời xin phép trò chuyện, không hỏi tên một đồ vật."
+            },
+            {
+              "text": "Người phụ nữ hỏi chuyện gì đã xảy ra trước đó.",
+              "reason": "Câu nói hàm ý cô ấy sẵn sàng nghe người đàn ông nói."
+            },
+            {
+              "text": "Người phụ nữ muốn biết nó ở đâu.",
+              "reason": "What is it không hỏi địa điểm."
+            }
+          ],
+          "keywords": [
+            "imply",
+            "what is it"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "She needs assistance with a task",
+            "vi_correct": "Cô ấy cần được giúp đỡ một việc",
+            "vi_distractors": [
+              {
+                "text": "Cô ấy cần hoàn thành một nhiệm vụ",
+                "reason": "Needs assistance là cần sự giúp đỡ."
+              },
+              {
+                "text": "Cô ấy đang giao một nhiệm vụ",
+                "reason": "Assistance là sự hỗ trợ, không phải nhiệm vụ được giao."
+              }
+            ],
+            "keywords": [
+              "needs assistance",
+              "task"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "She is curious about a machine",
+            "vi_correct": "Cô ấy tò mò về một chiếc máy",
+            "vi_distractors": [
+              {
+                "text": "Cô ấy lo lắng về một chiếc máy",
+                "reason": "Curious là tò mò, không phải lo lắng."
+              },
+              {
+                "text": "Cô ấy đang sửa một chiếc máy",
+                "reason": "Curious about không có nghĩa là sửa chữa."
+              }
+            ],
+            "keywords": [
+              "curious",
+              "machine"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "She has time to listen to the man",
+            "vi_correct": "Cô ấy có thời gian để lắng nghe người đàn ông",
+            "vi_distractors": [
+              {
+                "text": "Cô ấy cần người đàn ông lắng nghe mình",
+                "reason": "Listen to the man là lắng nghe người đàn ông."
+              },
+              {
+                "text": "Cô ấy không có thời gian trò chuyện",
+                "reason": "Câu nói thể hiện cô ấy sẵn sàng lắng nghe."
+              }
+            ],
+            "keywords": [
+              "time",
+              "listen"
+            ],
+            "correct": true
+          },
+          {
+            "label": "D",
+            "en": "She thinks an error has been made",
+            "vi_correct": "Cô ấy nghĩ rằng đã xảy ra một lỗi",
+            "vi_distractors": [
+              {
+                "text": "Cô ấy nghĩ mình đã mắc lỗi",
+                "reason": "Câu này không xác định cô ấy là người mắc lỗi."
+              },
+              {
+                "text": "Cô ấy đang sửa một lỗi",
+                "reason": "Thinks an error has been made là cho rằng đã xảy ra lỗi."
+              }
+            ],
+            "keywords": [
+              "thinks",
+              "error"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 36,
+        "prompt": {
+          "en": "Where most likely does the conversation take place?",
+          "vi_correct": "Cuộc trò chuyện có khả năng diễn ra ở đâu nhất?",
+          "vi_distractors": [
+            {
+              "text": "Cuộc trò chuyện diễn ra khi nào?",
+              "reason": "Where hỏi địa điểm."
+            },
+            {
+              "text": "Cuộc trò chuyện có thể diễn ra với ai?",
+              "reason": "Where most likely hỏi nơi chốn, không hỏi người."
+            },
+            {
+              "text": "Tại sao cuộc trò chuyện diễn ra ở đó?",
+              "reason": "Câu hỏi hỏi địa điểm, không hỏi lý do."
+            }
+          ],
+          "keywords": [
+            "where",
+            "take place"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "At a clothing store",
+            "vi_correct": "Tại một cửa hàng quần áo",
+            "vi_distractors": [
+              {
+                "text": "Đến một cửa hàng quần áo",
+                "reason": "At chỉ địa điểm, không chỉ hướng đi."
+              },
+              {
+                "text": "Tại một cửa hàng giặt ủi",
+                "reason": "Clothing store là cửa hàng quần áo."
+              }
+            ],
+            "keywords": [
+              "clothing store"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "At a stadium",
+            "vi_correct": "Tại một sân vận động",
+            "vi_distractors": [
+              {
+                "text": "Đến một sân vận động",
+                "reason": "At mô tả nơi diễn ra cuộc trò chuyện."
+              },
+              {
+                "text": "Tại một nhà thi đấu nhỏ",
+                "reason": "Stadium là sân vận động."
+              }
+            ],
+            "keywords": [
+              "stadium"
+            ],
+            "correct": true
+          },
+          {
+            "label": "C",
+            "en": "At an airport",
+            "vi_correct": "Tại một sân bay",
+            "vi_distractors": [
+              {
+                "text": "Từ một sân bay",
+                "reason": "At là tại, không phải from là từ."
+              },
+              {
+                "text": "Trên một chuyến bay",
+                "reason": "Airport là sân bay, không phải chuyến bay."
+              }
+            ],
+            "keywords": [
+              "airport"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "At a supermarket",
+            "vi_correct": "Tại một siêu thị",
+            "vi_distractors": [
+              {
+                "text": "Tại một cửa hàng tiện lợi",
+                "reason": "Supermarket là siêu thị."
+              },
+              {
+                "text": "Đi mua sắm ở siêu thị",
+                "reason": "Đáp án chỉ địa điểm, không nói hành động mua sắm."
+              }
+            ],
+            "keywords": [
+              "supermarket"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 37,
+        "prompt": {
+          "en": "What does the man suggest changing?",
+          "vi_correct": "Người đàn ông đề nghị thay đổi điều gì?",
+          "vi_distractors": [
+            {
+              "text": "Người đàn ông đề nghị ai thay đổi?",
+              "reason": "What hỏi nội dung cần thay đổi."
+            },
+            {
+              "text": "Người đàn ông đề nghị thay đổi vào lúc nào?",
+              "reason": "Câu hỏi không hỏi thời gian."
+            },
+            {
+              "text": "Người đàn ông đã thay đổi điều gì?",
+              "reason": "Suggest changing là đề nghị thay đổi, không phải đã thay đổi."
+            }
+          ],
+          "keywords": [
+            "suggest",
+            "changing"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "A dress code",
+            "vi_correct": "Quy định về trang phục",
+            "vi_distractors": [
+              {
+                "text": "Một bộ đồng phục",
+                "reason": "Dress code là quy định trang phục, không phải bộ quần áo."
+              },
+              {
+                "text": "Một mã số trang phục",
+                "reason": "Code ở đây là quy định."
+              }
+            ],
+            "keywords": [
+              "dress code"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "A heating method",
+            "vi_correct": "Một phương pháp sưởi ấm",
+            "vi_distractors": [
+              {
+                "text": "Một phương pháp làm mát",
+                "reason": "Heating là sưởi ấm."
+              },
+              {
+                "text": "Một chiếc máy sưởi",
+                "reason": "Method là phương pháp, không phải thiết bị."
+              }
+            ],
+            "keywords": [
+              "heating method"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "An inventory procedure",
+            "vi_correct": "Một quy trình kiểm kê hàng tồn kho",
+            "vi_distractors": [
+              {
+                "text": "Một thủ tục nhập cảnh",
+                "reason": "Inventory là hàng tồn kho, không phải nhập cảnh."
+              },
+              {
+                "text": "Một danh sách nhân viên",
+                "reason": "Inventory procedure là quy trình kiểm kê."
+              }
+            ],
+            "keywords": [
+              "inventory",
+              "procedure"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "A rest break policy",
+            "vi_correct": "Chính sách nghỉ giải lao",
+            "vi_distractors": [
+              {
+                "text": "Chính sách nghỉ việc",
+                "reason": "Rest break là giờ nghỉ giải lao, không phải nghỉ việc."
+              },
+              {
+                "text": "Một kỳ nghỉ dài",
+                "reason": "Break ở đây là quãng nghỉ ngắn."
+              }
+            ],
+            "keywords": [
+              "rest break",
+              "policy"
+            ],
+            "correct": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam31-32-34",
+    "exam": "Đề thi thử số 31",
+    "questions": [
+      {
+        "number": 32,
+        "prompt": {
+          "en": "Where most likely do the speakers work?",
+          "vi_correct": "Những người nói có khả năng làm việc ở đâu nhất?",
+          "vi_distractors": [
+            {
+              "text": "Những người nói làm việc với ai?",
+              "reason": "Where hỏi địa điểm, không hỏi người."
+            },
+            {
+              "text": "Những người nói làm việc khi nào?",
+              "reason": "Câu hỏi hỏi nơi làm việc."
+            },
+            {
+              "text": "Những người nói có thể làm công việc gì nhất?",
+              "reason": "Where most likely hỏi địa điểm, không hỏi nghề nghiệp."
+            }
+          ],
+          "keywords": [
+            "where",
+            "most likely",
+            "work"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "At a university",
+            "vi_correct": "Tại một trường đại học",
+            "vi_distractors": [
+              {
+                "text": "Đến một trường đại học",
+                "reason": "At chỉ địa điểm làm việc, không diễn tả hướng di chuyển."
+              },
+              {
+                "text": "Tại một trường trung học",
+                "reason": "University là trường đại học."
+              }
+            ],
+            "keywords": [
+              "university"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "At a rental car agency",
+            "vi_correct": "Tại một đại lý cho thuê xe",
+            "vi_distractors": [
+              {
+                "text": "Tại một đại lý bán xe",
+                "reason": "Rental car là xe cho thuê, không phải xe bán."
+              },
+              {
+                "text": "Thuê xe từ một đại lý",
+                "reason": "At chỉ địa điểm làm việc, không phải hành động thuê xe."
+              }
+            ],
+            "keywords": [
+              "rental car",
+              "agency"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "At a staffing service",
+            "vi_correct": "Tại một công ty cung ứng nhân sự",
+            "vi_distractors": [
+              {
+                "text": "Tại một dịch vụ phục vụ bàn",
+                "reason": "Staffing liên quan đến nhân sự, không phải phục vụ bàn."
+              },
+              {
+                "text": "Thuê nhân viên từ một công ty",
+                "reason": "Câu này nói địa điểm làm việc, không nói hành động thuê."
+              }
+            ],
+            "keywords": [
+              "staffing",
+              "service"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "At a post office",
+            "vi_correct": "Tại một bưu điện",
+            "vi_distractors": [
+              {
+                "text": "Gửi thư đến bưu điện",
+                "reason": "At a post office mô tả địa điểm, không phải hướng gửi."
+              },
+              {
+                "text": "Tại một văn phòng đăng bài",
+                "reason": "Post office là bưu điện."
+              }
+            ],
+            "keywords": [
+              "post office"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "prompt": {
+          "en": "What does the woman want to do?",
+          "vi_correct": "Người phụ nữ muốn làm gì?",
+          "vi_distractors": [
+            {
+              "text": "Người phụ nữ muốn làm việc đó ở đâu?",
+              "reason": "What hỏi hành động, không hỏi địa điểm."
+            },
+            {
+              "text": "Ai muốn làm việc đó?",
+              "reason": "What does the woman want to do hỏi việc cô ấy muốn làm."
+            },
+            {
+              "text": "Người phụ nữ đã làm việc đó chưa?",
+              "reason": "Want to do diễn tả mong muốn, không phải việc đã hoàn tất."
+            }
+          ],
+          "keywords": [
+            "what",
+            "want to do"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "Correct a billing error",
+            "vi_correct": "Sửa một lỗi thanh toán",
+            "vi_distractors": [
+              {
+                "text": "Gây ra lỗi thanh toán",
+                "reason": "Correct là sửa lỗi, không phải gây ra lỗi."
+              },
+              {
+                "text": "Xác nhận một khoản thanh toán",
+                "reason": "Billing error là lỗi thanh toán cần sửa."
+              }
+            ],
+            "keywords": [
+              "correct",
+              "billing error"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "Apply for a promotion",
+            "vi_correct": "Nộp đơn xin thăng chức",
+            "vi_distractors": [
+              {
+                "text": "Nộp đơn xin khuyến mãi",
+                "reason": "Promotion ở ngữ cảnh nghề nghiệp là thăng chức."
+              },
+              {
+                "text": "Quảng bá một chương trình",
+                "reason": "Apply for là nộp đơn xin, không phải quảng bá."
+              }
+            ],
+            "keywords": [
+              "apply for",
+              "promotion"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "Obtain a parking permit",
+            "vi_correct": "Xin giấy phép đỗ xe",
+            "vi_distractors": [
+              {
+                "text": "Cấp giấy phép đỗ xe",
+                "reason": "Obtain là xin/nhận được, không phải cấp phép."
+              },
+              {
+                "text": "Xin giấy phép lái xe",
+                "reason": "Parking permit là giấy phép đỗ xe."
+              }
+            ],
+            "keywords": [
+              "obtain",
+              "parking permit"
+            ],
+            "correct": true
+          },
+          {
+            "label": "D",
+            "en": "Remodel an office space",
+            "vi_correct": "Cải tạo không gian văn phòng",
+            "vi_distractors": [
+              {
+                "text": "Thuê một không gian văn phòng",
+                "reason": "Remodel là cải tạo, không phải thuê."
+              },
+              {
+                "text": "Thiết kế lại lịch làm việc",
+                "reason": "Office space là không gian văn phòng."
+              }
+            ],
+            "keywords": [
+              "remodel",
+              "office space"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "prompt": {
+          "en": "What does the man recommend doing?",
+          "vi_correct": "Người đàn ông khuyên nên làm gì?",
+          "vi_distractors": [
+            {
+              "text": "Người đàn ông khuyên ai nên làm việc đó?",
+              "reason": "What hỏi hành động được khuyên."
+            },
+            {
+              "text": "Người đàn ông đang tìm lời khuyên về việc gì?",
+              "reason": "Recommend doing là khuyên nên làm, không phải tìm lời khuyên."
+            },
+            {
+              "text": "Người đàn ông khuyên nên làm việc đó ở đâu?",
+              "reason": "Câu hỏi không hỏi địa điểm."
+            }
+          ],
+          "keywords": [
+            "what",
+            "recommend doing"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "Using an expense account",
+            "vi_correct": "Sử dụng tài khoản chi phí",
+            "vi_distractors": [
+              {
+                "text": "Mở một tài khoản chi phí",
+                "reason": "Using là sử dụng, không phải mở tài khoản."
+              },
+              {
+                "text": "Kiểm tra một khoản chi",
+                "reason": "Expense account là tài khoản chi phí."
+              }
+            ],
+            "keywords": [
+              "using",
+              "expense account"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "Going through a process online",
+            "vi_correct": "Thực hiện quy trình trực tuyến",
+            "vi_distractors": [
+              {
+                "text": "Bỏ qua một quy trình trên mạng",
+                "reason": "Go through là thực hiện/trải qua, không phải bỏ qua."
+              },
+              {
+                "text": "Thực hiện quy trình trực tiếp tại văn phòng",
+                "reason": "Online nghĩa là trực tuyến."
+              }
+            ],
+            "keywords": [
+              "go through",
+              "process",
+              "online"
+            ],
+            "correct": true
+          },
+          {
+            "label": "C",
+            "en": "Contacting a former coworker",
+            "vi_correct": "Liên hệ với một đồng nghiệp cũ",
+            "vi_distractors": [
+              {
+                "text": "Liên hệ với một đồng nghiệp mới",
+                "reason": "Former là cũ/trước đây."
+              },
+              {
+                "text": "Chấm dứt liên lạc với đồng nghiệp cũ",
+                "reason": "Contacting là liên hệ."
+              }
+            ],
+            "keywords": [
+              "contacting",
+              "former coworker"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "Scanning a set of documents",
+            "vi_correct": "Quét một bộ tài liệu",
+            "vi_distractors": [
+              {
+                "text": "In một bộ tài liệu",
+                "reason": "Scanning là quét, không phải in."
+              },
+              {
+                "text": "Đọc lướt một bộ tài liệu",
+                "reason": "Scan ở đây là quét tài liệu bằng thiết bị."
+              }
+            ],
+            "keywords": [
+              "scanning",
+              "documents"
+            ],
+            "correct": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam31-35-37",
+    "exam": "Đề thi thử số 31",
+    "questions": [
+      {
+        "number": 35,
+        "prompt": {
+          "en": "Where most likely are the speakers?",
+          "vi_correct": "Những người nói có khả năng đang ở đâu nhất?",
+          "vi_distractors": [
+            {
+              "text": "Những người nói đang ở với ai?",
+              "reason": "Where hỏi địa điểm, không hỏi người."
+            },
+            {
+              "text": "Những người nói có khả năng làm nghề gì?",
+              "reason": "Câu hỏi hỏi nơi họ đang ở."
+            },
+            {
+              "text": "Những người nói sẽ đi đâu?",
+              "reason": "Are the speakers hỏi vị trí hiện tại, không hỏi điểm đến."
+            }
+          ],
+          "keywords": [
+            "where",
+            "most likely"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "At a fitness center",
+            "vi_correct": "Tại một trung tâm thể dục",
+            "vi_distractors": [
+              {
+                "text": "Tại một cửa hàng thể thao",
+                "reason": "Fitness center là nơi tập thể dục."
+              },
+              {
+                "text": "Đến một trung tâm thể dục",
+                "reason": "At chỉ địa điểm, không chỉ hướng đi."
+              }
+            ],
+            "keywords": [
+              "fitness center"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "At an art gallery",
+            "vi_correct": "Tại một phòng trưng bày nghệ thuật",
+            "vi_distractors": [
+              {
+                "text": "Tại một lớp học mỹ thuật",
+                "reason": "Art gallery là phòng trưng bày."
+              },
+              {
+                "text": "Tác phẩm nghệ thuật ở phòng trưng bày",
+                "reason": "Đáp án chỉ địa điểm của người nói."
+              }
+            ],
+            "keywords": [
+              "art gallery"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "At a pharmacy",
+            "vi_correct": "Tại một hiệu thuốc",
+            "vi_distractors": [
+              {
+                "text": "Tại một phòng khám",
+                "reason": "Pharmacy là hiệu thuốc."
+              },
+              {
+                "text": "Mua thuốc ở hiệu thuốc",
+                "reason": "At a pharmacy chỉ địa điểm, không nói hành động mua."
+              }
+            ],
+            "keywords": [
+              "pharmacy"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "At a hotel",
+            "vi_correct": "Tại một khách sạn",
+            "vi_distractors": [
+              {
+                "text": "Đến một khách sạn",
+                "reason": "At mô tả nơi họ đang ở."
+              },
+              {
+                "text": "Tại một nhà hàng trong khách sạn",
+                "reason": "Đáp án chỉ khách sạn, không nói nhà hàng."
+              }
+            ],
+            "keywords": [
+              "hotel"
+            ],
+            "correct": true
+          }
+        ]
+      },
+      {
+        "number": 36,
+        "prompt": {
+          "en": "What is out of order?",
+          "vi_correct": "Thiết bị nào đang bị hỏng?",
+          "vi_distractors": [
+            {
+              "text": "Ai đang không theo đúng thứ tự?",
+              "reason": "Out of order ở đây chỉ thiết bị hỏng."
+            },
+            {
+              "text": "Thứ tự nào cần được sắp xếp lại?",
+              "reason": "Cụm này hỏi vật dụng không hoạt động."
+            },
+            {
+              "text": "Thiết bị nào đang được đặt hàng?",
+              "reason": "Out of order không có nghĩa là đang đặt hàng."
+            }
+          ],
+          "keywords": [
+            "what",
+            "out of order"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "An electronic lock",
+            "vi_correct": "Một ổ khóa điện tử",
+            "vi_distractors": [
+              {
+                "text": "Một chìa khóa điện tử",
+                "reason": "Lock là ổ khóa, không phải chìa khóa."
+              },
+              {
+                "text": "Một cánh cửa tự động",
+                "reason": "Electronic lock là khóa điện tử."
+              }
+            ],
+            "keywords": [
+              "electronic lock"
+            ],
+            "correct": true
+          },
+          {
+            "label": "B",
+            "en": "A water dispenser",
+            "vi_correct": "Một máy lọc nước",
+            "vi_distractors": [
+              {
+                "text": "Một bình đựng nước",
+                "reason": "Dispenser là máy cấp nước."
+              },
+              {
+                "text": "Một máy rửa nước",
+                "reason": "Water dispenser là thiết bị cung cấp nước."
+              }
+            ],
+            "keywords": [
+              "water dispenser"
+            ],
+            "correct": false
+          },
+          {
+            "label": "C",
+            "en": "A desktop computer",
+            "vi_correct": "Một máy tính để bàn",
+            "vi_distractors": [
+              {
+                "text": "Một máy tính xách tay",
+                "reason": "Desktop là máy tính để bàn."
+              },
+              {
+                "text": "Một bàn máy tính",
+                "reason": "Desktop computer là máy tính, không phải chiếc bàn."
+              }
+            ],
+            "keywords": [
+              "desktop computer"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "An elevator door",
+            "vi_correct": "Một cánh cửa thang máy",
+            "vi_distractors": [
+              {
+                "text": "Một cửa ra vào ở tầng lầu",
+                "reason": "Elevator là thang máy."
+              },
+              {
+                "text": "Một thang máy bị hỏng",
+                "reason": "Đáp án nói cửa thang máy, không phải toàn bộ thang máy."
+              }
+            ],
+            "keywords": [
+              "elevator door"
+            ],
+            "correct": false
+          }
+        ]
+      },
+      {
+        "number": 37,
+        "prompt": {
+          "en": "Why should the repair be done quickly?",
+          "vi_correct": "Tại sao việc sửa chữa cần được hoàn tất nhanh chóng?",
+          "vi_distractors": [
+            {
+              "text": "Ai nên sửa chữa thiết bị thật nhanh?",
+              "reason": "Why hỏi lý do, không hỏi người thực hiện."
+            },
+            {
+              "text": "Việc sửa chữa sẽ diễn ra khi nào?",
+              "reason": "Câu hỏi hỏi lý do cần làm nhanh."
+            },
+            {
+              "text": "Việc sửa chữa được thực hiện như thế nào?",
+              "reason": "Why hỏi nguyên nhân, không hỏi cách thức."
+            }
+          ],
+          "keywords": [
+            "why",
+            "repair",
+            "quickly"
+          ]
+        },
+        "options": [
+          {
+            "label": "A",
+            "en": "Some complaints were received",
+            "vi_correct": "Đã nhận được một số lời phàn nàn",
+            "vi_distractors": [
+              {
+                "text": "Một số lời phàn nàn đã được gửi đi",
+                "reason": "Were received là đã nhận được."
+              },
+              {
+                "text": "Sẽ có người gửi khiếu nại",
+                "reason": "Câu này nói các khiếu nại đã được nhận."
+              }
+            ],
+            "keywords": [
+              "complaints",
+              "received"
+            ],
+            "correct": false
+          },
+          {
+            "label": "B",
+            "en": "Many visitors are expected",
+            "vi_correct": "Dự kiến sẽ có nhiều khách",
+            "vi_distractors": [
+              {
+                "text": "Nhiều khách đã rời đi",
+                "reason": "Are expected là được dự kiến sẽ đến."
+              },
+              {
+                "text": "Nhiều khách đang được chờ đón ở nơi khác",
+                "reason": "Expected ở đây là dự kiến có khách."
+              }
+            ],
+            "keywords": [
+              "visitors",
+              "expected"
+            ],
+            "correct": true
+          },
+          {
+            "label": "C",
+            "en": "A warranty will expire",
+            "vi_correct": "Một chế độ bảo hành sắp hết hạn",
+            "vi_distractors": [
+              {
+                "text": "Một chế độ bảo hành vừa được gia hạn",
+                "reason": "Will expire là sẽ hết hạn."
+              },
+              {
+                "text": "Một sản phẩm sẽ được bảo hành",
+                "reason": "Expire là hết hạn, không phải bắt đầu bảo hành."
+              }
+            ],
+            "keywords": [
+              "warranty",
+              "expire"
+            ],
+            "correct": false
+          },
+          {
+            "label": "D",
+            "en": "A security issue may arise",
+            "vi_correct": "Một vấn đề an ninh có thể phát sinh",
+            "vi_distractors": [
+              {
+                "text": "Một vấn đề an ninh đã được giải quyết",
+                "reason": "May arise là có thể phát sinh."
+              },
+              {
+                "text": "An ninh có thể được cải thiện",
+                "reason": "Issue may arise là sự cố có thể xuất hiện."
+              }
+            ],
+            "keywords": [
+              "security issue",
+              "arise"
+            ],
+            "correct": false
+          }
+        ]
+      }
+    ]
+  }
+]
