@@ -1,0 +1,16 @@
+{
+  "groups": [
+    {
+      "id": "listening-exam1-q32-34",
+      "source": "src/assets/nghe-part3/đề 1/Nghe part 3 Đề 1.mp3",
+      "start": 0,
+      "end": 84.17
+    },
+    {
+      "id": "listening-exam2-q32-34",
+      "source": "src/assets/nghe-part3/đề 2/Bản sao của Đề thi thử Toeic NEW FORMAT (2)_3.mp3",
+      "start": 0,
+      "end": 70.52
+    }
+  ]
+}

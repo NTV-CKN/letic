@@ -6,32 +6,33 @@
       {
         "number": 32,
         "prompt": {
-          "en": "Why is the woman calling?",
-          "vi_correct": "Tại sao người phụ nữ gọi điện?",
+          "en": "What information is the woman hoping to obtain about passport renewal?",
+          "vi_correct": "Ng??i ph? n? mu?n t?m hi?u th?ng tin g? v? vi?c gia h?n h? chi?u?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ gọi cho ai?",
-              "reason": "Why hỏi lý do, không hỏi người nhận cuộc gọi."
+              "text": "Ng??i ph? n? mu?n bi?t khi n?o c? ?y c? th? ?i c?ng t?c Singapore.",
+              "reason": "C?u g?c h?i th?ng tin v? gia h?n h? chi?u, kh?ng h?i l?ch tr?nh chuy?n ?i."
             },
             {
-              "text": "Người phụ nữ sẽ gọi lại khi nào?",
-              "reason": "Câu hỏi không hỏi thời điểm gọi lại."
+              "text": "Ng??i ph? n? mu?n h?i th? t?c xin c?p h? chi?u l?n ??u.",
+              "reason": "Renewal l? gia h?n h? chi?u hi?n c?, kh?ng ph?i xin c?p l?n ??u."
             },
             {
-              "text": "Người phụ nữ gọi điện từ đâu?",
-              "reason": "Why hỏi mục đích, không hỏi địa điểm."
+              "text": "Ng??i ph? n? mu?n n?p kho?n ph?t v? ??n xin gia h?n b? tr?.",
+              "reason": "Ng??i ph? n? ?ang h?i th?ng tin, kh?ng n?i r?ng c? ?y ph?i n?p ph?t."
             }
           ],
           "keywords": [
-            "why",
-            "calling"
+            "information",
+            "obtain",
+            "passport renewal"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "To inquire about a procedure",
-            "vi_correct": "Để hỏi về một thủ tục",
+            "en": "To ask about the passport renewal procedure",
+            "vi_correct": "?? h?i v? th? t?c gia h?n h? chi?u",
             "vi_distractors": [
               {
                 "text": "Để thực hiện một thủ tục",
@@ -43,15 +44,14 @@
               }
             ],
             "keywords": [
-              "inquire",
-              "procedure"
+              "passport renewal procedure"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "To pay a late fee",
-            "vi_correct": "Để trả phí trễ hạn",
+            "en": "To pay a penalty for submitting a late application",
+            "vi_correct": "?? n?p kho?n ph?t v? ??n xin ???c n?p mu?n",
             "vi_distractors": [
               {
                 "text": "Để nhận lại khoản phí trễ hạn",
@@ -63,15 +63,15 @@
               }
             ],
             "keywords": [
-              "pay",
-              "late fee"
+              "penalty",
+              "late application"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "To book some plane tickets",
-            "vi_correct": "Để đặt một vài vé máy bay",
+            "en": "To reserve plane tickets for an upcoming business trip",
+            "vi_correct": "?? ??t v? m?y bay cho chuy?n c?ng t?c s?p t?i",
             "vi_distractors": [
               {
                 "text": "Để hủy một vài vé máy bay",
@@ -83,15 +83,16 @@
               }
             ],
             "keywords": [
-              "book",
-              "plane tickets"
+              "reserve",
+              "plane tickets",
+              "business trip"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "To report a lost passport",
-            "vi_correct": "Để trình báo hộ chiếu bị mất",
+            "en": "To report a missing passport to the authorities",
+            "vi_correct": "?? tr?nh b?o h? chi?u th?t l?c v?i c? quan ch?c n?ng",
             "vi_distractors": [
               {
                 "text": "Để gia hạn hộ chiếu",
@@ -104,7 +105,8 @@
             ],
             "keywords": [
               "report",
-              "lost passport"
+              "missing passport",
+              "authorities"
             ],
             "correct": false
           }
@@ -113,33 +115,33 @@
       {
         "number": 33,
         "prompt": {
-          "en": "Why will the woman travel to Singapore?",
-          "vi_correct": "Tại sao người phụ nữ sẽ đi Singapore?",
+          "en": "Why does the woman need to travel to Singapore for a factory inspection?",
+          "vi_correct": "T?i sao ng??i ph? n? c?n ?i Singapore ?? ki?m tra nh? m?y?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ sẽ đi Singapore bằng cách nào?",
-              "reason": "Why hỏi lý do, không hỏi phương tiện."
+              "text": "Ng??i ph? n? mu?n bi?t th? t?c ki?m tra m?t nh? m?y ? Singapore.",
+              "reason": "C?u g?c h?i l? do chuy?n ?i, kh?ng h?i th? t?c ki?m tra."
             },
             {
-              "text": "Người phụ nữ sẽ đi Singapore khi nào?",
-              "reason": "Câu hỏi không hỏi thời gian."
+              "text": "Ng??i ph? n? s? ??n Singapore ?? tham d? m?t tri?n l?m th??ng m?i.",
+              "reason": "Factory inspection l? ho?t ??ng ki?m tra nh? m?y, kh?ng ph?i tham d? tri?n l?m."
             },
             {
-              "text": "Người phụ nữ đã đi Singapore chưa?",
-              "reason": "Will diễn tả kế hoạch tương lai, không hỏi việc đã xảy ra."
+              "text": "Ng??i ph? n? ?? ?i Singapore ?? ki?m tra nh? m?y.",
+              "reason": "Will travel di?n t? k? ho?ch t??ng lai, kh?ng ph?i s? vi?c ?? x?y ra."
             }
           ],
           "keywords": [
-            "why",
             "travel",
-            "Singapore"
+            "Singapore",
+            "factory inspection"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "To inspect a facility",
-            "vi_correct": "Để kiểm tra một cơ sở",
+            "en": "To inspect a factory facility during a business trip",
+            "vi_correct": "?? ki?m tra c? s? nh? m?y trong chuy?n c?ng t?c",
             "vi_distractors": [
               {
                 "text": "Để xây dựng một cơ sở",
@@ -152,14 +154,14 @@
             ],
             "keywords": [
               "inspect",
-              "facility"
+              "factory facility"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "To receive an award",
-            "vi_correct": "Để nhận một giải thưởng",
+            "en": "To receive an award at an annual company convention",
+            "vi_correct": "?? nh?n gi?i th??ng t?i h?i ngh? th??ng ni?n c?a c?ng ty",
             "vi_distractors": [
               {
                 "text": "Để trao một giải thưởng",
@@ -171,15 +173,15 @@
               }
             ],
             "keywords": [
-              "receive",
-              "award"
+              "award",
+              "annual convention"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "To sign a contract",
-            "vi_correct": "Để ký một hợp đồng",
+            "en": "To negotiate and sign a new vendor contract",
+            "vi_correct": "?? ??m ph?n v? k? h?p ??ng m?i v?i nh? cung c?p",
             "vi_distractors": [
               {
                 "text": "Để hủy một hợp đồng",
@@ -191,15 +193,15 @@
               }
             ],
             "keywords": [
-              "sign",
-              "contract"
+              "negotiate",
+              "vendor contract"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "To take a vacation",
-            "vi_correct": "Để đi nghỉ",
+            "en": "To take a vacation after the exhibition ends",
+            "vi_correct": "?? ?i ngh? sau khi tri?n l?m k?t th?c",
             "vi_distractors": [
               {
                 "text": "Để lên kế hoạch cho kỳ nghỉ",
@@ -211,8 +213,8 @@
               }
             ],
             "keywords": [
-              "take",
-              "vacation"
+              "vacation",
+              "exhibition"
             ],
             "correct": false
           }
@@ -221,32 +223,33 @@
       {
         "number": 34,
         "prompt": {
-          "en": "What does the woman plan to do?",
-          "vi_correct": "Người phụ nữ dự định làm gì?",
+          "en": "Which expedited service does the woman choose to avoid delaying her trip?",
+          "vi_correct": "Ng??i ph? n? ch?n d?ch v? l?m nhanh n?o ?? tr?nh tr? ho?n chuy?n ?i?",
           "vi_distractors": [
             {
-              "text": "Ai dự định làm việc đó?",
-              "reason": "What hỏi hành động, không hỏi người thực hiện."
+              "text": "Ng??i ph? n? ?? s? d?ng d?ch v? l?m nhanh cho l?n gia h?n tr??c.",
+              "reason": "C?u g?c h?i d?ch v? c? ?y quy?t ??nh ch?n, kh?ng ph?i vi?c ?? l?m tr??c ??y."
             },
             {
-              "text": "Người phụ nữ đã làm việc đó chưa?",
-              "reason": "Plan to hỏi dự định, không hỏi việc đã hoàn thành."
+              "text": "Ng??i ph? n? quy?t ??nh ho?n chuy?n ?i cho ??n khi h? chi?u ???c gia h?n.",
+              "reason": "C? ?y ch?n d?ch v? c?p t?c ?? kh?ng ph?i ho?n chuy?n ?i."
             },
             {
-              "text": "Người phụ nữ dự định làm việc đó ở đâu?",
-              "reason": "Câu hỏi không hỏi địa điểm."
+              "text": "Ng??i ph? n? ch?n d?ch v? th?ng th??ng ?? ti?t ki?m chi ph?.",
+              "reason": "C? ?y ch?p nh?n tr? th?m ti?n cho d?ch v? l?m nhanh."
             }
           ],
           "keywords": [
-            "what",
-            "plan to do"
+            "expedited service",
+            "avoid delaying",
+            "trip"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "Call back later",
-            "vi_correct": "Gọi lại sau",
+            "en": "Call the passport office again after her business trip",
+            "vi_correct": "G?i l?i cho v?n ph?ng h? chi?u sau chuy?n c?ng t?c",
             "vi_distractors": [
               {
                 "text": "Chờ người khác gọi lại",
@@ -258,15 +261,15 @@
               }
             ],
             "keywords": [
-              "call back",
-              "later"
+              "call",
+              "passport office"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "Use an express service",
-            "vi_correct": "Sử dụng dịch vụ làm nhanh",
+            "en": "Use an express service to receive her passport promptly",
+            "vi_correct": "S? d?ng d?ch v? c?p t?c ?? s?m nh?n h? chi?u",
             "vi_distractors": [
               {
                 "text": "Cung cấp một dịch vụ nhanh",
@@ -278,15 +281,15 @@
               }
             ],
             "keywords": [
-              "use",
-              "express service"
+              "express service",
+              "promptly"
             ],
             "correct": true
           },
           {
             "label": "C",
-            "en": "Postpone her trip",
-            "vi_correct": "Hoãn chuyến đi của cô ấy",
+            "en": "Postpone her scheduled trip until the passport arrives",
+            "vi_correct": "Ho?n chuy?n ?i ?? l?n l?ch cho ??n khi h? chi?u ???c g?i ??n",
             "vi_distractors": [
               {
                 "text": "Dời chuyến đi lên sớm hơn",
@@ -299,14 +302,14 @@
             ],
             "keywords": [
               "postpone",
-              "trip"
+              "scheduled trip"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "Search for information online",
-            "vi_correct": "Tìm thông tin trên mạng",
+            "en": "Search the government portal for renewal information",
+            "vi_correct": "T?m th?ng tin gia h?n tr?n c?ng th?ng tin ch?nh ph?",
             "vi_distractors": [
               {
                 "text": "Đăng thông tin lên mạng",
@@ -318,8 +321,8 @@
               }
             ],
             "keywords": [
-              "search for",
-              "online"
+              "government portal",
+              "renewal"
             ],
             "correct": false
           }
@@ -334,32 +337,33 @@
       {
         "number": 35,
         "prompt": {
-          "en": "Who most likely is the man?",
-          "vi_correct": "Người đàn ông có khả năng là ai nhất?",
+          "en": "Which professional role best describes the man called to repair the air conditioner?",
+          "vi_correct": "Vai tr? ngh? nghi?p n?o m? t? ??ng nh?t ng??i ??n ?ng ???c g?i ??n s?a ?i?u h?a?",
           "vi_distractors": [
             {
-              "text": "Người đàn ông muốn gặp ai nhất?",
-              "reason": "Who hỏi danh tính, không hỏi người anh ấy muốn gặp."
+              "text": "Ng??i ??n ?ng ph? tr?ch cung c?p thi?t b? cho t?a nh?.",
+              "reason": "C?u h?i y?u c?u x?c ??nh ngh? nghi?p c?a ng??i ??n ?ng, kh?ng h?i anh ?y cung c?p g?."
             },
             {
-              "text": "Người đàn ông làm việc ở đâu?",
-              "reason": "Câu hỏi không hỏi địa điểm."
+              "text": "Ng??i ??n ?ng ???c giao s?p x?p l?ch cho ??i b?o tr?.",
+              "reason": "Ng??i ??n ?ng ???c g?i ??n s?a thi?t b?, kh?ng ph?i ?i?u ph?i l?ch."
             },
             {
-              "text": "Người đàn ông đã làm gì?",
-              "reason": "Câu hỏi không hỏi hành động đã xảy ra."
+              "text": "Ng??i ??n ?ng l? nh?n vi?n b?o v? ?ang ki?m tra h?nh lang t?ng ba.",
+              "reason": "Th?ng tin v? vi?c s?a ?i?u h?a cho th?y anh ?y l? k? thu?t vi?n."
             }
           ],
           "keywords": [
-            "who",
-            "most likely"
+            "professional role",
+            "repair",
+            "air conditioner"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "A technician",
-            "vi_correct": "Một kỹ thuật viên",
+            "en": "A service technician responsible for repairing building equipment",
+            "vi_correct": "M?t k? thu?t vi?n d?ch v? ph? tr?ch s?a thi?t b? trong t?a nh?",
             "vi_distractors": [
               {
                 "text": "Một khách hàng",
@@ -371,14 +375,15 @@
               }
             ],
             "keywords": [
-              "technician"
+              "service technician",
+              "repairing equipment"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "A security guard",
-            "vi_correct": "Một nhân viên bảo vệ",
+            "en": "A security guard assigned to monitor the third-floor corridor",
+            "vi_correct": "M?t nh?n vi?n b?o v? ???c ph?n c?ng gi?m s?t h?nh lang t?ng ba",
             "vi_distractors": [
               {
                 "text": "Một kỹ thuật viên bảo mật",
@@ -390,14 +395,15 @@
               }
             ],
             "keywords": [
-              "security guard"
+              "security guard",
+              "monitor"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "A salesperson",
-            "vi_correct": "Một nhân viên bán hàng",
+            "en": "A salesperson who manages the company?s vendor contracts",
+            "vi_correct": "M?t nh?n vi?n b?n h?ng qu?n l? h?p ??ng v?i nh? cung c?p",
             "vi_distractors": [
               {
                 "text": "Một nhân viên mua hàng",
@@ -409,14 +415,15 @@
               }
             ],
             "keywords": [
-              "salesperson"
+              "salesperson",
+              "vendor contracts"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "A new client",
-            "vi_correct": "Một khách hàng mới",
+            "en": "A new client who requested an equipment inspection",
+            "vi_correct": "M?t kh?ch h?ng m?i ?? y?u c?u ki?m tra thi?t b?",
             "vi_distractors": [
               {
                 "text": "Một nhân viên mới",
@@ -428,7 +435,8 @@
               }
             ],
             "keywords": [
-              "new client"
+              "new client",
+              "inspection"
             ],
             "correct": false
           }
@@ -437,32 +445,33 @@
       {
         "number": 36,
         "prompt": {
-          "en": "What problem does the woman mention?",
-          "vi_correct": "Người phụ nữ đề cập đến vấn đề gì?",
+          "en": "Why must visitors use the stairway instead of the elevator?",
+          "vi_correct": "T?i sao kh?ch ph?i ?i c?u thang b? thay v? thang m?y?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ giải quyết vấn đề nào?",
-              "reason": "Mention hỏi vấn đề được nhắc đến, không hỏi cách giải quyết."
+              "text": "Kh?ch ph?i d?ng thang m?y v? c?u thang ?ang ???c s?n.",
+              "reason": "C?u g?c n?i khu v?c thang m?y ?ang s?n, kh?ng ph?i c?u thang."
             },
             {
-              "text": "Ai nhắc đến vấn đề?",
-              "reason": "What problem hỏi nội dung vấn đề."
+              "text": "To?n b? t?a nh? ?? ??ng c?a ?? ??i b?o tr? s?a ch?a.",
+              "reason": "Ch? khu v?c c? thang m?y b? h?n ch? ra v?o, t?a nh? kh?ng ??ng c?a ho?n to?n."
             },
             {
-              "text": "Vấn đề xảy ra ở đâu?",
-              "reason": "Câu hỏi không hỏi địa điểm."
+              "text": "Thang m?y ch?a ho?t ??ng v? nh?n vi?n b?o tr? v?ng m?t.",
+              "reason": "C?u g?c n?i khu v?c ?ang ???c s?n, kh?ng n?i nh?n vi?n v?ng m?t."
             }
           ],
           "keywords": [
-            "what problem",
-            "mention"
+            "visitors",
+            "stairway",
+            "elevator"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "A door is locked shut",
-            "vi_correct": "Một cánh cửa bị khóa chặt",
+            "en": "The main entrance door has been locked for maintenance",
+            "vi_correct": "C?a ra v?o ch?nh ?? b? kh?a ?? b?o tr?",
             "vi_distractors": [
               {
                 "text": "Một cánh cửa đang mở rộng",
@@ -474,15 +483,15 @@
               }
             ],
             "keywords": [
-              "door",
-              "locked shut"
+              "entrance door",
+              "maintenance"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "A business has closed",
-            "vi_correct": "Một doanh nghiệp đã đóng cửa",
+            "en": "The business has temporarily closed for renovations",
+            "vi_correct": "Doanh nghi?p t?m th?i ??ng c?a ?? c?i t?o",
             "vi_distractors": [
               {
                 "text": "Một doanh nghiệp sắp khai trương",
@@ -494,15 +503,15 @@
               }
             ],
             "keywords": [
-              "business",
-              "closed"
+              "temporarily closed",
+              "renovations"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "An area is off limits",
-            "vi_correct": "Một khu vực bị cấm ra vào",
+            "en": "The elevator section is temporarily off limits while being painted",
+            "vi_correct": "Khu v?c thang m?y t?m th?i b? c?m v?o trong l?c s?n s?a",
             "vi_distractors": [
               {
                 "text": "Một khu vực được tự do đi lại",
@@ -514,15 +523,15 @@
               }
             ],
             "keywords": [
-              "area",
+              "elevator section",
               "off limits"
             ],
             "correct": true
           },
           {
             "label": "D",
-            "en": "An employee is absent",
-            "vi_correct": "Một nhân viên vắng mặt",
+            "en": "A maintenance crew member is absent from the building",
+            "vi_correct": "M?t nh?n vi?n ??i b?o tr? v?ng m?t t?i t?a nh?",
             "vi_distractors": [
               {
                 "text": "Một nhân viên đã có mặt",
@@ -534,7 +543,7 @@
               }
             ],
             "keywords": [
-              "employee",
+              "maintenance crew",
               "absent"
             ],
             "correct": false
@@ -544,32 +553,33 @@
       {
         "number": 37,
         "prompt": {
-          "en": "What does the man ask about?",
-          "vi_correct": "Người đàn ông hỏi về điều gì?",
+          "en": "Where should the technician submit the itemized invoice after completing the repair?",
+          "vi_correct": "K? thu?t vi?n n?n n?p h?a ??n chi ti?t ? ??u sau khi s?a ch?a xong?",
           "vi_distractors": [
             {
-              "text": "Người đàn ông hỏi ai về việc đó?",
-              "reason": "What hỏi nội dung, không hỏi người được hỏi."
+              "text": "K? thu?t vi?n n?n n?p h?a ??n tr??c khi ho?n t?t vi?c s?a ch?a.",
+              "reason": "C?u g?c n?i n?p h?a ??n sau khi ho?n th?nh c?ng vi?c."
             },
             {
-              "text": "Người đàn ông hỏi vào lúc nào?",
-              "reason": "Câu hỏi không hỏi thời gian."
+              "text": "Ng??i qu?n l? mu?n bi?t khi n?o h?a ??n chi ti?t s? ??n.",
+              "reason": "Ng??i ??n ?ng h?i ??a ?i?m n?p h?a ??n, kh?ng h?i th?i gian nh?n."
             },
             {
-              "text": "Người đàn ông trả lời câu hỏi nào?",
-              "reason": "Ask about là hỏi về, không phải trả lời."
+              "text": "K? thu?t vi?n c?n h?i n?i ?? xe t?i sau khi s?a xong.",
+              "reason": "C?u h?i li?n quan ??n h?a ??n, kh?ng ph?i v? tr? ?? xe."
             }
           ],
           "keywords": [
-            "what",
-            "ask about"
+            "technician",
+            "itemized invoice",
+            "submit"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "Where to submit an invoice",
-            "vi_correct": "Nơi nộp hóa đơn",
+            "en": "Where to hand over the itemized invoice after the repair",
+            "vi_correct": "N?i b?n giao h?a ??n chi ti?t sau khi s?a xong",
             "vi_distractors": [
               {
                 "text": "Nơi nhận hóa đơn",
@@ -581,16 +591,15 @@
               }
             ],
             "keywords": [
-              "where",
-              "submit",
-              "invoice"
+              "hand over",
+              "itemized invoice"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "When some equipment will arrive",
-            "vi_correct": "Khi nào một số thiết bị sẽ đến",
+            "en": "When the replacement equipment is scheduled to arrive",
+            "vi_correct": "Khi n?o thi?t b? thay th? d? ki?n s? ???c giao ??n",
             "vi_distractors": [
               {
                 "text": "Thiết bị sẽ được giao đến đâu",
@@ -602,16 +611,15 @@
               }
             ],
             "keywords": [
-              "when",
-              "equipment",
-              "arrive"
+              "replacement equipment",
+              "scheduled to arrive"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "Where to park his truck",
-            "vi_correct": "Nơi đỗ xe tải của anh ấy",
+            "en": "Where to park his service truck near the building",
+            "vi_correct": "N?i ?? xe t?i d?ch v? g?n t?a nh?",
             "vi_distractors": [
               {
                 "text": "Cách sửa xe tải của anh ấy",
@@ -623,16 +631,15 @@
               }
             ],
             "keywords": [
-              "where",
               "park",
-              "truck"
+              "service truck"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "When the work will be completed",
-            "vi_correct": "Khi nào công việc sẽ hoàn thành",
+            "en": "When the air-conditioning maintenance work will be completed",
+            "vi_correct": "Khi n?o c?ng vi?c b?o tr? ?i?u h?a s? ho?n t?t",
             "vi_distractors": [
               {
                 "text": "Ai sẽ hoàn thành công việc",
@@ -644,8 +651,7 @@
               }
             ],
             "keywords": [
-              "when",
-              "work",
+              "maintenance work",
               "completed"
             ],
             "correct": false
@@ -661,32 +667,33 @@
       {
         "number": 32,
         "prompt": {
-          "en": "Why is the man calling?",
-          "vi_correct": "Tại sao người đàn ông gọi điện?",
+          "en": "What business information does the man want to confirm before visiting the pharmacy?",
+          "vi_correct": "Ng??i ??n ?ng mu?n x?c nh?n th?ng tin ho?t ??ng n?o tr??c khi ??n hi?u thu?c?",
           "vi_distractors": [
             {
-              "text": "Người đàn ông gọi cho ai?",
-              "reason": "Why hỏi lý do, không hỏi người nhận cuộc gọi."
+              "text": "Ng??i ??n ?ng mu?n th?ng b?o gi? m? c?a cho nh?n vi?n hi?u thu?c.",
+              "reason": "He wants to find out the hours, kh?ng ph?i th?ng b?o cho hi?u thu?c."
             },
             {
-              "text": "Người đàn ông gọi điện vào lúc nào?",
-              "reason": "Câu hỏi không hỏi thời gian."
+              "text": "Ng??i ??n ?ng mu?n x?c nh?n gi? giao thu?c m?i v?o th? B?y.",
+              "reason": "Cu?c g?i h?i gi? m? c?a, kh?ng h?i l?ch giao thu?c."
             },
             {
-              "text": "Người đàn ông gọi điện từ đâu?",
-              "reason": "Câu hỏi không hỏi địa điểm."
+              "text": "Ng??i ph? n? mu?n bi?t khi n?o ng??i ??n ?ng s? ??n hi?u thu?c.",
+              "reason": "Ng??i g?i l? ng??i ??n ?ng v? anh ?y h?i gi? ho?t ??ng c?a hi?u thu?c."
             }
           ],
           "keywords": [
-            "why",
-            "calling"
+            "business information",
+            "confirm",
+            "pharmacy"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "To confirm a treatment technique",
-            "vi_correct": "Để xác nhận một phương pháp điều trị",
+            "en": "To confirm the pharmacist?s recommended treatment technique",
+            "vi_correct": "?? x?c nh?n ph??ng ph?p ?i?u tr? m? d??c s? ?? xu?t",
             "vi_distractors": [
               {
                 "text": "Để điều trị một kỹ thuật",
@@ -705,8 +712,8 @@
           },
           {
             "label": "B",
-            "en": "To find out some business hours",
-            "vi_correct": "Để hỏi giờ mở cửa",
+            "en": "To find out the pharmacy?s business hours on Saturday",
+            "vi_correct": "?? h?i gi? m? c?a c?a hi?u thu?c v?o th? B?y",
             "vi_distractors": [
               {
                 "text": "Để thông báo giờ làm việc",
@@ -718,15 +725,16 @@
               }
             ],
             "keywords": [
-              "find out",
-              "business hours"
+              "pharmacy",
+              "business hours",
+              "Saturday"
             ],
             "correct": true
           },
           {
             "label": "C",
-            "en": "To order some prescriptions",
-            "vi_correct": "Để đặt một số đơn thuốc",
+            "en": "To place an order for several prescription medications",
+            "vi_correct": "?? ??t m?t s? lo?i thu?c theo ??n",
             "vi_distractors": [
               {
                 "text": "Để kê một số đơn thuốc",
@@ -738,15 +746,15 @@
               }
             ],
             "keywords": [
-              "order",
-              "prescriptions"
+              "place an order",
+              "prescription medications"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "To give an authorization",
-            "vi_correct": "Để cấp phép",
+            "en": "To provide authorization for a prescription pickup",
+            "vi_correct": "?? c?p ph?p nh?n ??n thu?c",
             "vi_distractors": [
               {
                 "text": "Để xin cấp phép",
@@ -758,8 +766,8 @@
               }
             ],
             "keywords": [
-              "give",
-              "authorization"
+              "provide authorization",
+              "prescription pickup"
             ],
             "correct": false
           }
@@ -768,32 +776,33 @@
       {
         "number": 33,
         "prompt": {
-          "en": "What problem does the woman mention?",
-          "vi_correct": "Người phụ nữ đề cập đến vấn đề gì?",
+          "en": "What inventory problem does the woman report about the prescribed medication?",
+          "vi_correct": "Ng??i ph? n? b?o v?n ?? t?n kho n?o li?n quan ??n lo?i thu?c ???c k? ??n?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ đã đề cập vấn đề đó khi nào?",
-              "reason": "What hỏi nội dung vấn đề."
+              "text": "Ng??i ph? n? b?o r?ng lo?i thu?c k? ??n hi?n c? s?n trong kho.",
+              "reason": "C?u g?c n?i thu?c ?? h?t h?ng, kh?ng ph?i ?ang c? s?n."
             },
             {
-              "text": "Ai đề cập đến vấn đề?",
-              "reason": "What problem hỏi vấn đề gì, không hỏi ai."
+              "text": "Ng??i ??n ?ng b?o v?i d??c s? r?ng ??n thu?c c?a anh ?? h?t h?n.",
+              "reason": "Ng??i ph? n? th?ng b?o t?nh tr?ng thi?u thu?c, kh?ng ph?i t?nh tr?ng ??n thu?c."
             },
             {
-              "text": "Người phụ nữ giải quyết vấn đề ra sao?",
-              "reason": "Câu hỏi hỏi vấn đề được nêu, không hỏi cách giải quyết."
+              "text": "Nh? thu?c ch?a nh?n ???c ??n ??t h?ng c?a kh?ch h?ng.",
+              "reason": "V?n ?? ???c n?u l? thu?c h?t h?ng, kh?ng ph?i thi?u ??n ??t h?ng."
             }
           ],
           "keywords": [
-            "what problem",
-            "mention"
+            "inventory problem",
+            "medication",
+            "report"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "A pharmacist has not yet arrived",
-            "vi_correct": "Một dược sĩ vẫn chưa đến",
+            "en": "The pharmacist has not yet arrived for the morning shift",
+            "vi_correct": "D??c s? v?n ch?a ??n l?m ca s?ng",
             "vi_distractors": [
               {
                 "text": "Một dược sĩ đã rời đi",
@@ -806,14 +815,14 @@
             ],
             "keywords": [
               "pharmacist",
-              "not yet arrived"
+              "morning shift"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "A pharmacy is closed on weekends",
-            "vi_correct": "Một hiệu thuốc đóng cửa vào cuối tuần",
+            "en": "The pharmacy is closed during the weekend",
+            "vi_correct": "Hi?u thu?c ??ng c?a v?o cu?i tu?n",
             "vi_distractors": [
               {
                 "text": "Một hiệu thuốc mở cửa vào cuối tuần",
@@ -827,14 +836,14 @@
             "keywords": [
               "pharmacy",
               "closed",
-              "weekends"
+              "weekend"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "A handwritten message is unclear",
-            "vi_correct": "Một tin nhắn viết tay không rõ ràng",
+            "en": "The handwritten prescription is difficult to read",
+            "vi_correct": "??n thu?c vi?t tay kh? ??c",
             "vi_distractors": [
               {
                 "text": "Một tin nhắn viết tay rất dễ đọc",
@@ -846,15 +855,15 @@
               }
             ],
             "keywords": [
-              "handwritten",
-              "unclear"
+              "handwritten prescription",
+              "difficult to read"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "A product is not in stock",
-            "vi_correct": "Một sản phẩm hiện không có sẵn trong kho",
+            "en": "The prescribed medication is temporarily out of stock",
+            "vi_correct": "Lo?i thu?c ???c k? ??n hi?n t?m th?i ?? h?t h?ng",
             "vi_distractors": [
               {
                 "text": "Một sản phẩm đã được nhập kho",
@@ -866,8 +875,8 @@
               }
             ],
             "keywords": [
-              "product",
-              "not in stock"
+              "prescribed medication",
+              "out of stock"
             ],
             "correct": true
           }
@@ -876,32 +885,33 @@
       {
         "number": 34,
         "prompt": {
-          "en": "What does the woman recommend?",
-          "vi_correct": "Người phụ nữ khuyên điều gì?",
+          "en": "What alternative treatment does the woman recommend while the usual medication is unavailable?",
+          "vi_correct": "Ng??i ph? n? khuy?n d?ng ph??ng ?n ?i?u tr? thay th? n?o khi thu?c th??ng d?ng ch?a c? s?n?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ khuyên ai?",
-              "reason": "What hỏi nội dung lời khuyên."
+              "text": "Ng??i ph? n? khuy?n anh ?y ch? ??n khi thu?c th??ng d?ng ???c giao t?i.",
+              "reason": "C? ?y ?? xu?t d?ng m?t lo?i thu?c kh?c trong l?c ch?."
             },
             {
-              "text": "Người phụ nữ nhận được lời khuyên nào?",
-              "reason": "Recommend là khuyên người khác, không hỏi lời khuyên nhận được."
+              "text": "Ng??i ph? n? khuy?n ??t thu?c qua d?ch v? giao h?ng tr?c ti?p.",
+              "reason": "C?u g?c n?i d?ng thu?c thay th?, kh?ng n?i ??t giao thu?c."
             },
             {
-              "text": "Người phụ nữ khuyên vào lúc nào?",
-              "reason": "Câu hỏi không hỏi thời gian."
+              "text": "Ng??i ??n ?ng ???c khuy?n ti?p t?c d?ng lo?i thu?c th??ng d?ng hi?n c?.",
+              "reason": "Thu?c ban ??u ?? h?t h?ng; d??c s? ?? xu?t m?t lo?i t??ng t? thay th?."
             }
           ],
           "keywords": [
-            "what",
-            "recommend"
+            "alternative treatment",
+            "recommend",
+            "unavailable"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "Trying a direct shipping service",
-            "vi_correct": "Thử dịch vụ giao hàng trực tiếp",
+            "en": "Try a direct shipping service for the medication",
+            "vi_correct": "Th? s? d?ng d?ch v? giao thu?c tr?c ti?p",
             "vi_distractors": [
               {
                 "text": "Cung cấp dịch vụ giao hàng trực tiếp",
@@ -913,15 +923,15 @@
               }
             ],
             "keywords": [
-              "trying",
-              "direct shipping"
+              "direct shipping service",
+              "medication"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "Reading the back of a box",
-            "vi_correct": "Đọc mặt sau của một chiếc hộp",
+            "en": "Read the dosage and instructions on the package",
+            "vi_correct": "??c li?u l??ng v? h??ng d?n tr?n bao b?",
             "vi_distractors": [
               {
                 "text": "Viết lên mặt sau của hộp",
@@ -933,15 +943,15 @@
               }
             ],
             "keywords": [
-              "reading",
-              "back of a box"
+              "dosage",
+              "instructions"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "Communicating by e-mail",
-            "vi_correct": "Trao đổi qua email",
+            "en": "Contact the pharmacy by e-mail about the shipment",
+            "vi_correct": "Li?n h? v?i hi?u thu?c qua email v? l? h?ng",
             "vi_distractors": [
               {
                 "text": "Gửi email để quảng cáo",
@@ -953,15 +963,15 @@
               }
             ],
             "keywords": [
-              "communicating",
-              "e-mail"
+              "contact",
+              "shipment"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "Taking another medication",
-            "vi_correct": "Dùng một loại thuốc khác",
+            "en": "Take an available alternative medication in the meantime",
+            "vi_correct": "Trong l?c ch?, h?y d?ng m?t lo?i thu?c thay th? hi?n c?",
             "vi_distractors": [
               {
                 "text": "Ngừng dùng mọi loại thuốc",
@@ -973,8 +983,9 @@
               }
             ],
             "keywords": [
-              "taking",
-              "another medication"
+              "available",
+              "alternative medication",
+              "meantime"
             ],
             "correct": true
           }
@@ -989,32 +1000,33 @@
       {
         "number": 35,
         "prompt": {
-          "en": "What does the woman imply when she says, “What is it?”",
-          "vi_correct": "Người phụ nữ ngụ ý điều gì khi nói: “Có chuyện gì vậy?”",
+          "en": "What does the woman?s response suggest about her availability to discuss his concern?",
+          "vi_correct": "C?u tr? l?i c?a ng??i ph? n? cho bi?t ?i?u g? v? vi?c c? ?y c? th? trao ??i v?n ?? c?a anh ?y?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ hỏi món đồ đó là gì.",
-              "reason": "Câu nói đáp lại lời xin phép trò chuyện, không hỏi tên một đồ vật."
+              "text": "C? ?y c?n ng??i ??n ?ng h? tr? m?t nhi?m v? trong ca l?m.",
+              "reason": "C?u tr? l?i cho th?y c? ?y s?n s?ng nghe anh ?y n?i, kh?ng y?u c?u tr? gi?p."
             },
             {
-              "text": "Người phụ nữ hỏi chuyện gì đã xảy ra trước đó.",
-              "reason": "Câu nói hàm ý cô ấy sẵn sàng nghe người đàn ông nói."
+              "text": "C? ?y t? m? v? c?ch v?n h?nh m?y l?m x?c x?ch.",
+              "reason": "C?u g?c n?i v? vi?c c? ?y c? th?i gian tr? chuy?n, kh?ng h?i v? m?y m?c."
             },
             {
-              "text": "Người phụ nữ muốn biết nó ở đâu.",
-              "reason": "What is it không hỏi địa điểm."
+              "text": "C? ?y ngh? r?ng ng??i ??n ?ng ?? m?c l?i trong kh?u ki?m k?.",
+              "reason": "C?u tr? l?i kh?ng ?? c?p l?i hay vi?c ki?m k?."
             }
           ],
           "keywords": [
-            "imply",
-            "what is it"
+            "response",
+            "availability",
+            "discuss"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "She needs assistance with a task",
-            "vi_correct": "Cô ấy cần được giúp đỡ một việc",
+            "en": "She needs assistance with an assigned workplace task",
+            "vi_correct": "C? ?y c?n h? tr? cho m?t nhi?m v? ???c giao t?i n?i l?m vi?c",
             "vi_distractors": [
               {
                 "text": "Cô ấy cần hoàn thành một nhiệm vụ",
@@ -1026,15 +1038,15 @@
               }
             ],
             "keywords": [
-              "needs assistance",
-              "task"
+              "assistance",
+              "workplace task"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "She is curious about a machine",
-            "vi_correct": "Cô ấy tò mò về một chiếc máy",
+            "en": "She is curious about the hot-dog equipment in the snack bar",
+            "vi_correct": "C? ?y t? m? v? thi?t b? l?m x?c x?ch ? qu?y ?? ?n",
             "vi_distractors": [
               {
                 "text": "Cô ấy lo lắng về một chiếc máy",
@@ -1047,14 +1059,15 @@
             ],
             "keywords": [
               "curious",
-              "machine"
+              "equipment",
+              "snack bar"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "She has time to listen to the man",
-            "vi_correct": "Cô ấy có thời gian để lắng nghe người đàn ông",
+            "en": "She has time to listen to what the man needs to discuss",
+            "vi_correct": "C? ?y c? th?i gian l?ng nghe ?i?u ng??i ??n ?ng mu?n trao ??i",
             "vi_distractors": [
               {
                 "text": "Cô ấy cần người đàn ông lắng nghe mình",
@@ -1067,14 +1080,15 @@
             ],
             "keywords": [
               "time",
-              "listen"
+              "listen",
+              "discuss"
             ],
             "correct": true
           },
           {
             "label": "D",
-            "en": "She thinks an error has been made",
-            "vi_correct": "Cô ấy nghĩ rằng đã xảy ra một lỗi",
+            "en": "She thinks an error has occurred with the inventory",
+            "vi_correct": "C? ?y ngh? ?? x?y ra l?i trong kh?u ki?m k?",
             "vi_distractors": [
               {
                 "text": "Cô ấy nghĩ mình đã mắc lỗi",
@@ -1086,8 +1100,8 @@
               }
             ],
             "keywords": [
-              "thinks",
-              "error"
+              "error",
+              "inventory"
             ],
             "correct": false
           }
@@ -1096,32 +1110,33 @@
       {
         "number": 36,
         "prompt": {
-          "en": "Where most likely does the conversation take place?",
-          "vi_correct": "Cuộc trò chuyện có khả năng diễn ra ở đâu nhất?",
+          "en": "Which business venue is the most likely setting for this conversation?",
+          "vi_correct": "??a ?i?m kinh doanh n?o c? kh? n?ng l? b?i c?nh cu?c tr? chuy?n nh?t?",
           "vi_distractors": [
             {
-              "text": "Cuộc trò chuyện diễn ra khi nào?",
-              "reason": "Where hỏi địa điểm."
+              "text": "Cu?c tr? chuy?n di?n ra t?i m?t c?a h?ng qu?n ?o.",
+              "reason": "Qu?y ?? ?n trong s?n v?n ??ng ???c nh?c ??n, kh?ng ph?i c?a h?ng qu?n ?o."
             },
             {
-              "text": "Cuộc trò chuyện có thể diễn ra với ai?",
-              "reason": "Where most likely hỏi nơi chốn, không hỏi người."
+              "text": "Cu?c tr? chuy?n di?n ra t?i s?n bay c?nh qu?y l? t?n.",
+              "reason": "B?i c?nh ???c nh?c ??n l? qu?y ?? ?n trong s?n v?n ??ng."
             },
             {
-              "text": "Tại sao cuộc trò chuyện diễn ra ở đó?",
-              "reason": "Câu hỏi hỏi địa điểm, không hỏi lý do."
+              "text": "Cu?c tr? chuy?n di?n ra t?i si?u th? g?n khu v?c ch? bi?n.",
+              "reason": "Qu?y ?? ?n thu?c s?n v?n ??ng, kh?ng ph?i si?u th?."
             }
           ],
           "keywords": [
-            "where",
-            "take place"
+            "business venue",
+            "most likely",
+            "setting"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "At a clothing store",
-            "vi_correct": "Tại một cửa hàng quần áo",
+            "en": "At a clothing store with a strict footwear policy",
+            "vi_correct": "T?i c?a h?ng qu?n ?o c? quy ??nh nghi?m ng?t v? gi?y d?p",
             "vi_distractors": [
               {
                 "text": "Đến một cửa hàng quần áo",
@@ -1133,14 +1148,15 @@
               }
             ],
             "keywords": [
-              "clothing store"
+              "clothing store",
+              "footwear policy"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "At a stadium",
-            "vi_correct": "Tại một sân vận động",
+            "en": "At a stadium snack bar during the summer season",
+            "vi_correct": "T?i qu?y ?? ?n trong s?n v?n ??ng v?o m?a h?",
             "vi_distractors": [
               {
                 "text": "Đến một sân vận động",
@@ -1152,14 +1168,16 @@
               }
             ],
             "keywords": [
-              "stadium"
+              "stadium",
+              "snack bar",
+              "summer"
             ],
             "correct": true
           },
           {
             "label": "C",
-            "en": "At an airport",
-            "vi_correct": "Tại một sân bay",
+            "en": "At an airport beside the main reception desk",
+            "vi_correct": "T?i s?n bay c?nh qu?y l? t?n ch?nh",
             "vi_distractors": [
               {
                 "text": "Từ một sân bay",
@@ -1171,14 +1189,15 @@
               }
             ],
             "keywords": [
-              "airport"
+              "airport",
+              "reception desk"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "At a supermarket",
-            "vi_correct": "Tại một siêu thị",
+            "en": "At a supermarket near the food-preparation area",
+            "vi_correct": "T?i si?u th? g?n khu v?c chu?n b? th?c ?n",
             "vi_distractors": [
               {
                 "text": "Tại một cửa hàng tiện lợi",
@@ -1190,7 +1209,8 @@
               }
             ],
             "keywords": [
-              "supermarket"
+              "supermarket",
+              "food-preparation area"
             ],
             "correct": false
           }
@@ -1199,32 +1219,33 @@
       {
         "number": 37,
         "prompt": {
-          "en": "What does the man suggest changing?",
-          "vi_correct": "Người đàn ông đề nghị thay đổi điều gì?",
+          "en": "What change to the workplace dress code does the man suggest for snack-bar staff?",
+          "vi_correct": "Ng??i ??n ?ng ?? ngh? thay ??i quy ??nh trang ph?c n?o cho nh?n vi?n qu?y ?? ?n?",
           "vi_distractors": [
             {
-              "text": "Người đàn ông đề nghị ai thay đổi?",
-              "reason": "What hỏi nội dung cần thay đổi."
+              "text": "Ng??i ??n ?ng ?? ngh? l?p th?m qu?t ?? c?i thi?n th?ng gi?.",
+              "reason": "?? l? gi?i ph?p c?a ng??i ph? n?; ng??i ??n ?ng ?? ngh? thay ??i gi?y d?p."
             },
             {
-              "text": "Người đàn ông đề nghị thay đổi vào lúc nào?",
-              "reason": "Câu hỏi không hỏi thời gian."
+              "text": "Ng??i ??n ?ng mu?n ?i?u ch?nh nhi?t ?? c?a m?y l?m x?c x?ch.",
+              "reason": "Anh ?y ?? ngh? thay ??i quy ??nh trang ph?c, kh?ng ?? c?p ?i?u ch?nh m?y."
             },
             {
-              "text": "Người đàn ông đã thay đổi điều gì?",
-              "reason": "Suggest changing là đề nghị thay đổi, không phải đã thay đổi."
+              "text": "Ng??i ??n ?ng ?? ngh? thay ??i quy tr?nh ki?m k? v?t t?.",
+              "reason": "C?u h?i ?? c?p vi?c ?i d?p thay cho gi?y b?t m?i."
             }
           ],
           "keywords": [
-            "suggest",
-            "changing"
+            "change",
+            "workplace dress code",
+            "staff"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "A dress code",
-            "vi_correct": "Quy định về trang phục",
+            "en": "A dress-code revision allowing staff to wear sandals",
+            "vi_correct": "?i?u ch?nh quy ??nh trang ph?c ?? nh?n vi?n ???c ?i d?p",
             "vi_distractors": [
               {
                 "text": "Một bộ đồng phục",
@@ -1236,14 +1257,15 @@
               }
             ],
             "keywords": [
-              "dress code"
+              "dress-code revision",
+              "sandals"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "A heating method",
-            "vi_correct": "Một phương pháp sưởi ấm",
+            "en": "A different heating method for the food-preparation area",
+            "vi_correct": "M?t ph??ng ph?p s??i kh?c cho khu v?c chu?n b? th?c ?n",
             "vi_distractors": [
               {
                 "text": "Một phương pháp làm mát",
@@ -1255,14 +1277,15 @@
               }
             ],
             "keywords": [
-              "heating method"
+              "heating method",
+              "food-preparation area"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "An inventory procedure",
-            "vi_correct": "Một quy trình kiểm kê hàng tồn kho",
+            "en": "A revised inventory procedure for the hot-dog machines",
+            "vi_correct": "M?t quy tr?nh ki?m k? m?i cho m?y l?m x?c x?ch",
             "vi_distractors": [
               {
                 "text": "Một thủ tục nhập cảnh",
@@ -1274,15 +1297,15 @@
               }
             ],
             "keywords": [
-              "inventory",
-              "procedure"
+              "inventory procedure",
+              "machines"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "A rest break policy",
-            "vi_correct": "Chính sách nghỉ giải lao",
+            "en": "A longer rest-break policy during the summer season",
+            "vi_correct": "Ch?nh s?ch ngh? gi?i lao d?i h?n trong m?a h?",
             "vi_distractors": [
               {
                 "text": "Chính sách nghỉ việc",
@@ -1294,8 +1317,8 @@
               }
             ],
             "keywords": [
-              "rest break",
-              "policy"
+              "rest-break policy",
+              "summer"
             ],
             "correct": false
           }
@@ -1310,33 +1333,33 @@
       {
         "number": 32,
         "prompt": {
-          "en": "Where most likely do the speakers work?",
-          "vi_correct": "Những người nói có khả năng làm việc ở đâu nhất?",
+          "en": "Based on the fall semester and faculty positions, where do the speakers most likely work?",
+          "vi_correct": "D?a v?o h?c k? m?a thu v? v? tr? gi?ng vi?n, nh?ng ng??i n?i c? kh? n?ng l?m vi?c ? ??u?",
           "vi_distractors": [
             {
-              "text": "Những người nói làm việc với ai?",
-              "reason": "Where hỏi địa điểm, không hỏi người."
+              "text": "D?a v?o k? ngh? m?a thu v? v? tr? gi?ng vi?n, h? l?m vi?c t?i ??i l? cho thu? xe.",
+              "reason": "Faculty v? fall semester ch? m?i tr??ng ??i h?c, kh?ng ph?i ??i l? xe."
             },
             {
-              "text": "Những người nói làm việc khi nào?",
-              "reason": "Câu hỏi hỏi nơi làm việc."
+              "text": "Nh?ng ng??i n?i ?ang tuy?n nh?n vi?n cho m?t c?ng ty cung ?ng nh?n s?.",
+              "reason": "C?u g?c nh?c ??n gi?ng vi?n khoa Kinh t?, kh?ng ph?i d?ch v? tuy?n d?ng."
             },
             {
-              "text": "Những người nói có thể làm công việc gì nhất?",
-              "reason": "Where most likely hỏi địa điểm, không hỏi nghề nghiệp."
+              "text": "Nh?ng ng??i n?i l?m vi?c t?i b?u ?i?n trong k? ngh? m?a thu.",
+              "reason": "B?i c?nh h?c k? v? khoa Kinh t? cho th?y ??y l? tr??ng ??i h?c."
             }
           ],
           "keywords": [
-            "where",
-            "most likely",
-            "work"
+            "fall semester",
+            "faculty",
+            "most likely"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "At a university",
-            "vi_correct": "Tại một trường đại học",
+            "en": "At a university?s economics department preparing for the fall semester",
+            "vi_correct": "T?i khoa Kinh t? c?a m?t tr??ng ??i h?c ?ang chu?n b? cho h?c k? m?a thu",
             "vi_distractors": [
               {
                 "text": "Đến một trường đại học",
@@ -1348,14 +1371,16 @@
               }
             ],
             "keywords": [
-              "university"
+              "university",
+              "economics department",
+              "semester"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "At a rental car agency",
-            "vi_correct": "Tại một đại lý cho thuê xe",
+            "en": "At a rental-car agency processing customer reservations",
+            "vi_correct": "T?i ??i l? cho thu? xe ?ang x? l? ??t ch? c?a kh?ch",
             "vi_distractors": [
               {
                 "text": "Tại một đại lý bán xe",
@@ -1367,15 +1392,15 @@
               }
             ],
             "keywords": [
-              "rental car",
-              "agency"
+              "rental-car agency",
+              "reservations"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "At a staffing service",
-            "vi_correct": "Tại một công ty cung ứng nhân sự",
+            "en": "At a staffing service recruiting qualified candidates",
+            "vi_correct": "T?i c?ng ty cung ?ng nh?n s? ?ang tuy?n ?ng vi?n ?? ti?u chu?n",
             "vi_distractors": [
               {
                 "text": "Tại một dịch vụ phục vụ bàn",
@@ -1387,15 +1412,16 @@
               }
             ],
             "keywords": [
-              "staffing",
-              "service"
+              "staffing service",
+              "recruiting",
+              "qualified"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "At a post office",
-            "vi_correct": "Tại một bưu điện",
+            "en": "At a post office sorting business correspondence",
+            "vi_correct": "T?i b?u ?i?n ?ang ph?n lo?i th? t? c?ng vi?c",
             "vi_distractors": [
               {
                 "text": "Gửi thư đến bưu điện",
@@ -1407,7 +1433,8 @@
               }
             ],
             "keywords": [
-              "post office"
+              "post office",
+              "correspondence"
             ],
             "correct": false
           }
@@ -1416,32 +1443,33 @@
       {
         "number": 33,
         "prompt": {
-          "en": "What does the woman want to do?",
-          "vi_correct": "Người phụ nữ muốn làm gì?",
+          "en": "What does the newly hired faculty member need to obtain for parking on campus?",
+          "vi_correct": "Gi?ng vi?n m?i ???c tuy?n c?n xin gi?y t? g? ?? ?? xe trong khu?n vi?n tr??ng?",
           "vi_distractors": [
             {
-              "text": "Người phụ nữ muốn làm việc đó ở đâu?",
-              "reason": "What hỏi hành động, không hỏi địa điểm."
+              "text": "Gi?ng vi?n m?i c?n s?a l?i thanh to?n trong t?i kho?n chi ph? c?a tr??ng.",
+              "reason": "C? ?y mu?n xin gi?y ph?p ?? xe, kh?ng s?a h?a ??n."
             },
             {
-              "text": "Ai muốn làm việc đó?",
-              "reason": "What does the woman want to do hỏi việc cô ấy muốn làm."
+              "text": "Gi?ng vi?n m?i mu?n n?p ??n xin th?ng ch?c t?i khoa Kinh t?.",
+              "reason": "C?u g?c h?i v? gi?y ph?p ?? xe, kh?ng ph?i th?ng ch?c."
             },
             {
-              "text": "Người phụ nữ đã làm việc đó chưa?",
-              "reason": "Want to do diễn tả mong muốn, không phải việc đã hoàn tất."
+              "text": "Gi?ng vi?n m?i mu?n c?i t?o v?n ph?ng tr??c khi h?c k? b?t ??u.",
+              "reason": "C? ?y h?i c?ch xin th?/gi?y ph?p ?? xe, kh?ng ph?i s?a v?n ph?ng."
             }
           ],
           "keywords": [
-            "what",
-            "want to do"
+            "newly hired",
+            "obtain",
+            "parking"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "Correct a billing error",
-            "vi_correct": "Sửa một lỗi thanh toán",
+            "en": "Correct a billing error on a university expense account",
+            "vi_correct": "S?a l?i thanh to?n trong t?i kho?n chi ph? c?a tr??ng ??i h?c",
             "vi_distractors": [
               {
                 "text": "Gây ra lỗi thanh toán",
@@ -1453,15 +1481,15 @@
               }
             ],
             "keywords": [
-              "correct",
-              "billing error"
+              "billing error",
+              "expense account"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "Apply for a promotion",
-            "vi_correct": "Nộp đơn xin thăng chức",
+            "en": "Apply for a promotion in the economics department",
+            "vi_correct": "N?p ??n xin th?ng ch?c t?i khoa Kinh t?",
             "vi_distractors": [
               {
                 "text": "Nộp đơn xin khuyến mãi",
@@ -1473,15 +1501,16 @@
               }
             ],
             "keywords": [
-              "apply for",
-              "promotion"
+              "apply",
+              "promotion",
+              "department"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "Obtain a parking permit",
-            "vi_correct": "Xin giấy phép đỗ xe",
+            "en": "Obtain a faculty parking permit for the campus lot",
+            "vi_correct": "Xin gi?y ph?p ?? xe c?a gi?ng vi?n t?i b?i xe trong tr??ng",
             "vi_distractors": [
               {
                 "text": "Cấp giấy phép đỗ xe",
@@ -1494,14 +1523,15 @@
             ],
             "keywords": [
               "obtain",
-              "parking permit"
+              "faculty parking permit",
+              "campus lot"
             ],
             "correct": true
           },
           {
             "label": "D",
-            "en": "Remodel an office space",
-            "vi_correct": "Cải tạo không gian văn phòng",
+            "en": "Remodel an office space before the semester begins",
+            "vi_correct": "C?i t?o kh?ng gian v?n ph?ng tr??c khi h?c k? b?t ??u",
             "vi_distractors": [
               {
                 "text": "Thuê một không gian văn phòng",
@@ -1514,7 +1544,8 @@
             ],
             "keywords": [
               "remodel",
-              "office space"
+              "office space",
+              "semester"
             ],
             "correct": false
           }
@@ -1523,32 +1554,33 @@
       {
         "number": 34,
         "prompt": {
-          "en": "What does the man recommend doing?",
-          "vi_correct": "Người đàn ông khuyên nên làm gì?",
+          "en": "Which online application method does the man recommend for obtaining a faculty parking permit?",
+          "vi_correct": "Ng??i ??n ?ng khuy?n d?ng ph??ng th?c ??ng k? tr?c tuy?n n?o ?? xin gi?y ph?p ?? xe cho gi?ng vi?n?",
           "vi_distractors": [
             {
-              "text": "Người đàn ông khuyên ai nên làm việc đó?",
-              "reason": "What hỏi hành động được khuyên."
+              "text": "Ng??i ??n ?ng khuy?n thanh to?n l? ph? b?ng t?i kho?n chi ph?.",
+              "reason": "C?u g?c khuy?n n?p ??n tr?c tuy?n, kh?ng n?i c?ch thanh to?n."
             },
             {
-              "text": "Người đàn ông đang tìm lời khuyên về việc gì?",
-              "reason": "Recommend doing là khuyên nên làm, không phải tìm lời khuyên."
+              "text": "Ng??i ??n ?ng khuy?n li?n h? ??ng nghi?p c? ph? tr?ch b?i xe.",
+              "reason": "Anh ?y ?? xu?t d?ng c?ng th?ng tin c?a tr??ng."
             },
             {
-              "text": "Người đàn ông khuyên nên làm việc đó ở đâu?",
-              "reason": "Câu hỏi không hỏi địa điểm."
+              "text": "Ng??i ??n ?ng khuy?n qu?t gi?y t? r?i g?i email cho v?n ph?ng.",
+              "reason": "C?u g?c khuy?n d?ng c?ng th?ng tin tr?c tuy?n, kh?ng ?? c?p qu?t h? s?."
             }
           ],
           "keywords": [
-            "what",
-            "recommend doing"
+            "online application",
+            "recommend",
+            "parking permit"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "Using an expense account",
-            "vi_correct": "Sử dụng tài khoản chi phí",
+            "en": "Use an expense account to cover the permit fee",
+            "vi_correct": "D?ng t?i kho?n chi ph? ?? thanh to?n l? ph? gi?y ph?p",
             "vi_distractors": [
               {
                 "text": "Mở một tài khoản chi phí",
@@ -1560,15 +1592,15 @@
               }
             ],
             "keywords": [
-              "using",
-              "expense account"
+              "expense account",
+              "permit fee"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "Going through a process online",
-            "vi_correct": "Thực hiện quy trình trực tuyến",
+            "en": "Submit the parking application through the faculty portal",
+            "vi_correct": "N?p ??n xin ?? xe th?ng qua c?ng th?ng tin gi?ng vi?n",
             "vi_distractors": [
               {
                 "text": "Bỏ qua một quy trình trên mạng",
@@ -1580,16 +1612,16 @@
               }
             ],
             "keywords": [
-              "go through",
-              "process",
-              "online"
+              "submit",
+              "parking application",
+              "faculty portal"
             ],
             "correct": true
           },
           {
             "label": "C",
-            "en": "Contacting a former coworker",
-            "vi_correct": "Liên hệ với một đồng nghiệp cũ",
+            "en": "Contact a former coworker who manages the parking lot",
+            "vi_correct": "Li?n h? ??ng nghi?p c? ph? tr?ch b?i ?? xe",
             "vi_distractors": [
               {
                 "text": "Liên hệ với một đồng nghiệp mới",
@@ -1601,15 +1633,15 @@
               }
             ],
             "keywords": [
-              "contacting",
+              "contact",
               "former coworker"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "Scanning a set of documents",
-            "vi_correct": "Quét một bộ tài liệu",
+            "en": "Scan and e-mail a set of supporting documents",
+            "vi_correct": "Qu?t v? g?i email m?t b? gi?y t? h? tr?",
             "vi_distractors": [
               {
                 "text": "In một bộ tài liệu",
@@ -1621,8 +1653,8 @@
               }
             ],
             "keywords": [
-              "scanning",
-              "documents"
+              "scan",
+              "supporting documents"
             ],
             "correct": false
           }
@@ -1637,32 +1669,33 @@
       {
         "number": 35,
         "prompt": {
-          "en": "Where most likely are the speakers?",
-          "vi_correct": "Những người nói có khả năng đang ở đâu nhất?",
+          "en": "Based on the lobby, guest rooms, and housekeeping report, where are the speakers working?",
+          "vi_correct": "D?a v?o s?nh, ph?ng ngh? v? b?o c?o c?a b? ph?n bu?ng ph?ng, nh?ng ng??i n?i l?m vi?c ? ??u?",
           "vi_distractors": [
             {
-              "text": "Những người nói đang ở với ai?",
-              "reason": "Where hỏi địa điểm, không hỏi người."
+              "text": "D?a v?o s?nh v? ph?ng ngh?, h? ?ang l?m vi?c t?i trung t?m th? d?c.",
+              "reason": "C?c ph?ng ??i v? b? ph?n bu?ng ph?ng l? d?u hi?u c?a kh?ch s?n."
             },
             {
-              "text": "Những người nói có khả năng làm nghề gì?",
-              "reason": "Câu hỏi hỏi nơi họ đang ở."
+              "text": "Nh?ng ng??i n?i l?m vi?c t?i ph?ng tr?ng b?y ?ang chu?n b? tri?n l?m.",
+              "reason": "C?u g?c nh?c ??n s?nh, ph?ng ??i v? d?ch v? d?n ph?ng."
             },
             {
-              "text": "Những người nói sẽ đi đâu?",
-              "reason": "Are the speakers hỏi vị trí hiện tại, không hỏi điểm đến."
+              "text": "Nh?ng ng??i n?i ?ang l?m vi?c ? hi?u thu?c ch? l? thu?c m?i.",
+              "reason": "Kh?ng c? nh?c ??n ??n thu?c hay hi?u thu?c; b?i c?nh l? n?i l?u tr?."
             }
           ],
           "keywords": [
-            "where",
-            "most likely"
+            "lobby",
+            "guest rooms",
+            "housekeeping"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "At a fitness center",
-            "vi_correct": "Tại một trung tâm thể dục",
+            "en": "At a fitness center with several locker rooms",
+            "vi_correct": "T?i trung t?m th? d?c c? m?t s? ph?ng thay ??",
             "vi_distractors": [
               {
                 "text": "Tại một cửa hàng thể thao",
@@ -1674,14 +1707,15 @@
               }
             ],
             "keywords": [
-              "fitness center"
+              "fitness center",
+              "locker rooms"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "At an art gallery",
-            "vi_correct": "Tại một phòng trưng bày nghệ thuật",
+            "en": "At an art gallery preparing a new exhibition",
+            "vi_correct": "T?i ph?ng tr?ng b?y ngh? thu?t ?ang chu?n b? tri?n l?m m?i",
             "vi_distractors": [
               {
                 "text": "Tại một lớp học mỹ thuật",
@@ -1693,14 +1727,15 @@
               }
             ],
             "keywords": [
-              "art gallery"
+              "art gallery",
+              "exhibition"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "At a pharmacy",
-            "vi_correct": "Tại một hiệu thuốc",
+            "en": "At a pharmacy waiting for a medication shipment",
+            "vi_correct": "T?i hi?u thu?c ?ang ch? l? thu?c ???c giao ??n",
             "vi_distractors": [
               {
                 "text": "Tại một phòng khám",
@@ -1712,14 +1747,15 @@
               }
             ],
             "keywords": [
-              "pharmacy"
+              "pharmacy",
+              "shipment"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "At a hotel",
-            "vi_correct": "Tại một khách sạn",
+            "en": "At a hotel that is fully booked for several evenings",
+            "vi_correct": "T?i kh?ch s?n ?? k?n ph?ng trong v?i bu?i t?i",
             "vi_distractors": [
               {
                 "text": "Đến một khách sạn",
@@ -1731,7 +1767,8 @@
               }
             ],
             "keywords": [
-              "hotel"
+              "hotel",
+              "fully booked"
             ],
             "correct": true
           }
@@ -1740,32 +1777,33 @@
       {
         "number": 36,
         "prompt": {
-          "en": "What is out of order?",
-          "vi_correct": "Thiết bị nào đang bị hỏng?",
+          "en": "Which access-control device is preventing staff from entering the double room?",
+          "vi_correct": "Thi?t b? ki?m so?t ra v?o n?o ?ang khi?n nh?n vi?n kh?ng th? v?o ph?ng ??i?",
           "vi_distractors": [
             {
-              "text": "Ai đang không theo đúng thứ tự?",
-              "reason": "Out of order ở đây chỉ thiết bị hỏng."
+              "text": "M?y l?c n??c c?n thay h?p l?c n?n nh?n vi?n kh?ng v?o ???c ph?ng.",
+              "reason": "Thi?t b? g?y tr? ng?i l? kh?a c?a nh?n th?, kh?ng ph?i m?y l?c n??c."
             },
             {
-              "text": "Thứ tự nào cần được sắp xếp lại?",
-              "reason": "Cụm này hỏi vật dụng không hoạt động."
+              "text": "M?y t?nh ?? b?n m?t ngu?n ?i?n v? ch?n l?i v?o ph?ng ??i.",
+              "reason": "C?u g?c n?i kh?a c?a kh?ng nh?n th? kh?a."
             },
             {
-              "text": "Thiết bị nào đang được đặt hàng?",
-              "reason": "Out of order không có nghĩa là đang đặt hàng."
+              "text": "C?a thang m?y ?ang t?m ng?ng ho?t ??ng n?n kh?ng v?o ???c ph?ng.",
+              "reason": "Thi?t b? b? h?ng l? kh?a c?a ph?ng, kh?ng ph?i thang m?y."
             }
           ],
           "keywords": [
-            "what",
-            "out of order"
+            "access-control device",
+            "preventing",
+            "double room"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "An electronic lock",
-            "vi_correct": "Một ổ khóa điện tử",
+            "en": "An electronic door lock that will not accept keycards",
+            "vi_correct": "Kh?a c?a ?i?n t? kh?ng nh?n th? ph?ng",
             "vi_distractors": [
               {
                 "text": "Một chìa khóa điện tử",
@@ -1777,14 +1815,15 @@
               }
             ],
             "keywords": [
-              "electronic lock"
+              "electronic door lock",
+              "keycards"
             ],
             "correct": true
           },
           {
             "label": "B",
-            "en": "A water dispenser",
-            "vi_correct": "Một máy lọc nước",
+            "en": "A water dispenser that needs a replacement cartridge",
+            "vi_correct": "M?y l?c n??c c?n thay h?p l?c",
             "vi_distractors": [
               {
                 "text": "Một bình đựng nước",
@@ -1796,14 +1835,15 @@
               }
             ],
             "keywords": [
-              "water dispenser"
+              "water dispenser",
+              "replacement cartridge"
             ],
             "correct": false
           },
           {
             "label": "C",
-            "en": "A desktop computer",
-            "vi_correct": "Một máy tính để bàn",
+            "en": "A desktop computer with an inconsistent power supply",
+            "vi_correct": "M?y t?nh ?? b?n c? ngu?n ?i?n kh?ng ?n ??nh",
             "vi_distractors": [
               {
                 "text": "Một máy tính xách tay",
@@ -1815,14 +1855,15 @@
               }
             ],
             "keywords": [
-              "desktop computer"
+              "desktop computer",
+              "inconsistent"
             ],
             "correct": false
           },
           {
             "label": "D",
-            "en": "An elevator door",
-            "vi_correct": "Một cánh cửa thang máy",
+            "en": "An elevator door that is temporarily out of service",
+            "vi_correct": "C?a thang m?y t?m th?i ng?ng ho?t ??ng",
             "vi_distractors": [
               {
                 "text": "Một cửa ra vào ở tầng lầu",
@@ -1834,7 +1875,8 @@
               }
             ],
             "keywords": [
-              "elevator door"
+              "elevator door",
+              "out of service"
             ],
             "correct": false
           }
@@ -1843,33 +1885,33 @@
       {
         "number": 37,
         "prompt": {
-          "en": "Why should the repair be done quickly?",
-          "vi_correct": "Tại sao việc sửa chữa cần được hoàn tất nhanh chóng?",
+          "en": "Why does the manager want the maintenance crew to complete the repair promptly?",
+          "vi_correct": "T?i sao qu?n l? mu?n ??i b?o tr? ho?n t?t vi?c s?a ch?a nhanh ch?ng?",
           "vi_distractors": [
             {
-              "text": "Ai nên sửa chữa thiết bị thật nhanh?",
-              "reason": "Why hỏi lý do, không hỏi người thực hiện."
+              "text": "Qu?n l? mu?n s?a nhanh v? kh?ch ?? g?i nhi?u khi?u n?i v? c?n ph?ng.",
+              "reason": "L? do ???c n?u l? kh?ch s?n ?? k?n ph?ng, kh?ng ph?i ?? nh?n khi?u n?i."
             },
             {
-              "text": "Việc sửa chữa sẽ diễn ra khi nào?",
-              "reason": "Câu hỏi hỏi lý do cần làm nhanh."
+              "text": "Qu?n l? mu?n s?a nhanh v? b?o h?nh c?a nh? s?n xu?t s?p h?t h?n.",
+              "reason": "Cu?c tr? chuy?n kh?ng ?? c?p th?i h?n b?o h?nh."
             },
             {
-              "text": "Việc sửa chữa được thực hiện như thế nào?",
-              "reason": "Why hỏi nguyên nhân, không hỏi cách thức."
+              "text": "Qu?n l? lo ng?i v?n ?? an ninh s? ph?t sinh n?u ph?ng ???c cho thu?.",
+              "reason": "L? do l? nhu c?u l?u tr? cao trong hai bu?i t?i t?i."
             }
           ],
           "keywords": [
-            "why",
+            "maintenance crew",
             "repair",
-            "quickly"
+            "promptly"
           ]
         },
         "options": [
           {
             "label": "A",
-            "en": "Some complaints were received",
-            "vi_correct": "Đã nhận được một số lời phàn nàn",
+            "en": "Several guest complaints about the room have already been received",
+            "vi_correct": "?? nh?n ???c m?t s? khi?u n?i c?a kh?ch v? c?n ph?ng",
             "vi_distractors": [
               {
                 "text": "Một số lời phàn nàn đã được gửi đi",
@@ -1881,15 +1923,15 @@
               }
             ],
             "keywords": [
-              "complaints",
+              "guest complaints",
               "received"
             ],
             "correct": false
           },
           {
             "label": "B",
-            "en": "Many visitors are expected",
-            "vi_correct": "Dự kiến sẽ có nhiều khách",
+            "en": "Many hotel visitors are expected over the next two evenings",
+            "vi_correct": "D? ki?n s? c? nhi?u kh?ch t?i kh?ch s?n trong hai bu?i t?i t?i",
             "vi_distractors": [
               {
                 "text": "Nhiều khách đã rời đi",
@@ -1902,14 +1944,15 @@
             ],
             "keywords": [
               "visitors",
-              "expected"
+              "expected",
+              "two evenings"
             ],
             "correct": true
           },
           {
             "label": "C",
-            "en": "A warranty will expire",
-            "vi_correct": "Một chế độ bảo hành sắp hết hạn",
+            "en": "The manufacturer?s warranty is scheduled to expire soon",
+            "vi_correct": "B?o h?nh c?a nh? s?n xu?t d? ki?n s? s?m h?t h?n",
             "vi_distractors": [
               {
                 "text": "Một chế độ bảo hành vừa được gia hạn",
@@ -1921,6 +1964,7 @@
               }
             ],
             "keywords": [
+              "manufacturer",
               "warranty",
               "expire"
             ],
@@ -1928,8 +1972,8 @@
           },
           {
             "label": "D",
-            "en": "A security issue may arise",
-            "vi_correct": "Một vấn đề an ninh có thể phát sinh",
+            "en": "A security issue may arise if the room remains accessible",
+            "vi_correct": "V?n ?? an ninh c? th? ph?t sinh n?u ph?ng v?n c? th? ra v?o",
             "vi_distractors": [
               {
                 "text": "Một vấn đề an ninh đã được giải quyết",

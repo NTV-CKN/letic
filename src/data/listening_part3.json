@@ -1,0 +1,176 @@
+[
+  {
+    "id": "listening-exam1-q32-34",
+    "exam": "Đề thi thử số 1",
+    "audio_url": "/audio/part3-exam1-q32-34.mp3",
+    "correct_answers": ["B", "D", "C"],
+    "questions": [
+      {
+        "number": 32,
+        "en": "What are the speakers discussing?",
+        "options": [
+          { "label": "A", "en": "A motorcycle" },
+          { "label": "B", "en": "A mobile phone" },
+          { "label": "C", "en": "A laptop computer" },
+          { "label": "D", "en": "An exercise machine" }
+        ]
+      },
+      {
+        "number": 33,
+        "en": "What does the man ask about?",
+        "options": [
+          { "label": "A", "en": "The prices" },
+          { "label": "B", "en": "The battery life" },
+          { "label": "C", "en": "The warranty" },
+          { "label": "D", "en": "The color options" }
+        ]
+      },
+      {
+        "number": 34,
+        "en": "What will the woman most likely do next?",
+        "options": [
+          { "label": "A", "en": "Request some feedback" },
+          { "label": "B", "en": "Contact a technician" },
+          { "label": "C", "en": "Complete a transaction" },
+          { "label": "D", "en": "Create an online profile" }
+        ]
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Man",
+        "en": "I'm glad your store carries the new EPG8 smartphone. I've been waiting a long time to get it.",
+        "vi": "Tôi rất vui vì cửa hàng của cô có bán mẫu điện thoại thông minh EPG8 mới. Tôi đã chờ rất lâu để mua được nó."
+      },
+      {
+        "speaker": "Woman",
+        "en": "Yes, there's been a lot of interest in this phone.",
+        "vi": "Vâng, chiếc điện thoại này đang nhận được rất nhiều sự quan tâm."
+      },
+      {
+        "speaker": "Man",
+        "en": "What colors does it come in?",
+        "vi": "Sản phẩm có những màu nào?"
+      },
+      {
+        "speaker": "Woman",
+        "en": "Three: white, black, and gold. However, since the phone has been in such high demand, our store doesn't have all three colors in stock now.",
+        "vi": "Có ba màu: trắng, đen và vàng. Tuy nhiên, vì mẫu điện thoại này đang có nhu cầu rất cao nên hiện cửa hàng không có sẵn cả ba màu."
+      },
+      {
+        "speaker": "Man",
+        "en": "Oh. What colors do you have?",
+        "vi": "Ồ. Cửa hàng hiện có những màu nào?"
+      },
+      {
+        "speaker": "Woman",
+        "en": "Let's see. We have black phones, but no white or gold. We can place an order from the warehouse.",
+        "vi": "Để tôi xem. Chúng tôi có điện thoại màu đen, nhưng không có màu trắng hoặc vàng. Chúng tôi có thể đặt hàng từ kho."
+      },
+      {
+        "speaker": "Man",
+        "en": "The black phone looks nice. I think that's the one I'll get.",
+        "vi": "Điện thoại màu đen trông đẹp đấy. Tôi nghĩ tôi sẽ lấy chiếc đó."
+      },
+      {
+        "speaker": "Woman",
+        "en": "OK. Follow me to the register and I'll ring up your purchase. Then I'll activate the device for you.",
+        "vi": "Được. Mời anh theo tôi đến quầy thanh toán, tôi sẽ tính tiền món hàng. Sau đó tôi sẽ kích hoạt thiết bị cho anh."
+      }
+    ],
+    "evidence": [
+      {
+        "question_number": 32,
+        "quote": "your store carries the new EPG8 smartphone",
+        "paraphrase": "“Smartphone” được diễn đạt lại trong đáp án thành “mobile phone”; đây là điện thoại, không phải máy tính hay thiết bị tập luyện."
+      },
+      {
+        "question_number": 33,
+        "quote": "What colors does it come in?",
+        "paraphrase": "Câu hỏi về các màu sản phẩm tương ứng với “color options”, không hỏi giá, thời lượng pin hay bảo hành."
+      },
+      {
+        "question_number": 34,
+        "quote": "Follow me to the register and I'll ring up your purchase.",
+        "paraphrase": "“Ring up your purchase” nghĩa là tính tiền để hoàn tất giao dịch, không phải yêu cầu phản hồi hay tạo hồ sơ."
+      }
+    ]
+  },
+  {
+    "id": "listening-exam2-q32-34",
+    "exam": "Đề thi thử số 2",
+    "audio_url": "/audio/part3-exam2-q32-34.mp3",
+    "correct_answers": ["C", "A", "C"],
+    "questions": [
+      {
+        "number": 32,
+        "en": "Where most likely are the speakers?",
+        "options": [
+          { "label": "A", "en": "In a restaurant" },
+          { "label": "B", "en": "In a law office" },
+          { "label": "C", "en": "In a medical clinic" },
+          { "label": "D", "en": "In an electronics store" }
+        ]
+      },
+      {
+        "number": 33,
+        "en": "What problem does the woman mention?",
+        "options": [
+          { "label": "A", "en": "An appointment will begin later than expected." },
+          { "label": "B", "en": "A computer is not connected to the network." },
+          { "label": "C", "en": "A popular item is out of stock." },
+          { "label": "D", "en": "A receipt is incorrect." }
+        ]
+      },
+      {
+        "number": 34,
+        "en": "What does the woman request that the man do?",
+        "options": [
+          { "label": "A", "en": "Review an itemized list" },
+          { "label": "B", "en": "Speak to a manager" },
+          { "label": "C", "en": "Make a call from another location" },
+          { "label": "D", "en": "Submit multiple copies of a form" }
+        ]
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Man",
+        "en": "Good afternoon. I'm Robert Merril. I have an appointment for a checkup with Dr. Sanchez at 1:00 P.M.",
+        "vi": "Chào buổi chiều. Tôi là Robert Merril. Tôi có lịch khám với bác sĩ Sanchez lúc 1 giờ chiều."
+      },
+      {
+        "speaker": "Woman",
+        "en": "Yes, I see your name on the list. Unfortunately, the doctor is running about twenty minutes behind schedule.",
+        "vi": "Vâng, tôi thấy tên ông trong danh sách. Rất tiếc, bác sĩ đang trễ khoảng hai mươi phút so với lịch."
+      },
+      {
+        "speaker": "Man",
+        "en": "In that case, I'd better call my office to let them know I'll get back later than expected.",
+        "vi": "Nếu vậy, tốt hơn tôi nên gọi cho văn phòng để báo rằng tôi sẽ quay lại muộn hơn dự kiến."
+      },
+      {
+        "speaker": "Woman",
+        "en": "Of course. But could you go down to the cafeteria on the first floor to do that? We'd rather that you didn't make phone calls here in the waiting room.",
+        "vi": "Dĩ nhiên. Nhưng ông có thể xuống căng-tin ở tầng một để gọi không? Chúng tôi không muốn ông gọi điện ở phòng chờ này."
+      }
+    ],
+    "evidence": [
+      {
+        "question_number": 32,
+        "quote": "an appointment for a checkup with Dr. Sanchez",
+        "paraphrase": "“Checkup with Dr. Sanchez” và khu vực chờ của bệnh nhân cho thấy họ đang ở phòng khám, không phải nhà hàng hay cửa hàng."
+      },
+      {
+        "question_number": 33,
+        "quote": "the doctor is running about twenty minutes behind schedule",
+        "paraphrase": "“Behind schedule” được diễn đạt lại thành cuộc hẹn bắt đầu muộn hơn dự kiến."
+      },
+      {
+        "question_number": 34,
+        "quote": "could you go down to the cafeteria on the first floor to do that?",
+        "paraphrase": "Người phụ nữ yêu cầu ông xuống địa điểm khác để gọi điện; “another location” là cách diễn đạt lại hành động này."
+      }
+    ]
+  }
+]
